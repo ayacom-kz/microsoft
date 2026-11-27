@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>Регистрация — вариант 3</title>
+<script src="./_runtime/react.js"></script>
+<script src="./_runtime/react-dom.js"></script>
+<script src="./_runtime/support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;display=swap">
+<style>
+body{margin:0}
+a{color:#111114}a:hover{color:#4A4A52}
+.submit{border:0;cursor:pointer;font-family:'Manrope',system-ui,sans-serif;transition:filter .15s ease}
+.submit:hover{filter:brightness(0.93)}
+.field{width:100%;box-sizing:border-box;min-height:56px;padding:0 18px;border:1.5px solid #D4D4DA;border-radius:14px;background:#FFFFFF;font:500 17px 'Manrope',system-ui,sans-serif;color:#111114}
+.field::placeholder{color:#8A8A93}
+.field:focus{outline:none;border-color:#111114;box-shadow:0 0 0 3px rgba(17,17,20,0.12)}
+.submit:focus-visible{outline:2px solid #111114;outline-offset:3px}
+@media (max-width: 860px){.perf{display:none}}
+</style>
+</helmet>
+<section aria-labelledby="r3-h" style="background: #FFFFFF; color: #111114; font-family: 'Manrope', system-ui, sans-serif;">
+<div style="max-width: 1280px; margin: 0 auto; box-sizing: border-box; padding: 112px 40px; display: flex; flex-direction: column; align-items: center; gap: 48px;">
+<div style="display: flex; flex-direction: column; align-items: center; gap: 16px; text-align: center;">
+<h2 id="r3-h" style="margin: 0; font-size: clamp(40px, 4.4vw, 64px); line-height: 1; font-weight: 800; letter-spacing: -0.035em;">Заберите свой <span style="color: {{accent}};">билет</span></h2>
+<p style="margin: 0; max-width: 520px; font-size: 18px; line-height: 1.6; color: #55555E;">Оставьте рабочую почту — пришлём ссылку на подключение.</p>
+</div>
+<div style="width: 100%; max-width: 1080px; display: flex; flex-wrap: wrap; filter: drop-shadow(0 30px 40px rgba(40,40,80,0.18));">
+<div style="flex: 1 1 320px; min-width: 0; position: relative; background: linear-gradient(180deg, #FF0000, #8E1818); color: #FFFFFF; border-radius: 28px; padding: 40px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: space-between; gap: 32px; -webkit-mask: radial-gradient(circle 18px at 100% 0, transparent 98%, #000) top right / 100% 51% no-repeat, radial-gradient(circle 18px at 100% 100%, transparent 98%, #000) bottom right / 100% 51% no-repeat; mask: radial-gradient(circle 18px at 100% 0, transparent 98%, #000) top right / 100% 51% no-repeat, radial-gradient(circle 18px at 100% 100%, transparent 98%, #000) bottom right / 100% 51% no-repeat">
+<div style="display: flex; flex-direction: column; gap: 8px;">
+<span style="font-size: 13px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase;">Онлайн-вебинар</span>
+<span style="font-size: 56px; line-height: 0.95; font-weight: 800; letter-spacing: -0.04em;">AI &amp; 1С</span>
+<span style="font-size: 16px; line-height: 1.4; font-weight: 600;">От бизнес-данных к бизнес-решениям вместе с Microsoft</span>
+</div>
+<dl style="margin: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px 20px;">
+<div style="display: flex; flex-direction: column; gap: 4px;"><dt style="font-size: 12px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase;">Дата</dt><dd style="margin: 0; font-size: 20px; font-weight: 800;">10.12.2026</dd></div>
+<div style="display: flex; flex-direction: column; gap: 4px;"><dt style="font-size: 12px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase;">Время</dt><dd style="margin: 0; font-size: 20px; font-weight: 800;">16:00–17:15</dd></div>
+<div style="display: flex; flex-direction: column; gap: 4px;"><dt style="font-size: 12px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase;">Формат</dt><dd style="margin: 0; font-size: 20px; font-weight: 800;">Онлайн</dd></div>
+<div style="display: flex; flex-direction: column; gap: 4px;"><dt style="font-size: 12px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase;">Спикеры</dt><dd style="margin: 0; font-size: 20px; font-weight: 800;">Microsoft · Solvas</dd></div>
+</dl>
+</div>
+<div aria-hidden="true" class="perf" style="flex: 0 0 2px; margin: 24px 0; background: repeating-linear-gradient(180deg, #F0C2C6 0 8px, transparent 8px 16px);"></div>
+<div style="flex: 1.4 1 420px; min-width: 0; background: #FFFFFF; border-radius: 28px; padding: 40px; box-sizing: border-box; -webkit-mask: radial-gradient(circle 18px at 0 0, transparent 98%, #000) top left / 100% 51% no-repeat, radial-gradient(circle 18px at 0 100%, transparent 98%, #000) bottom left / 100% 51% no-repeat; mask: radial-gradient(circle 18px at 0 0, transparent 98%, #000) top left / 100% 51% no-repeat, radial-gradient(circle 18px at 0 100%, transparent 98%, #000) bottom left / 100% 51% no-repeat;">
+<sc-if value="{{ notSent }}" hint-placeholder-val="{{ true }}">
+<form onSubmit="{{ submit }}" style="display: flex; flex-direction: column; gap: 16px;">
+<div style="display: flex; flex-direction: column; gap: 16px;">
+<div style="display: flex; flex-direction: column; gap: 8px;">
+<label for="r3-name" style="font-size: 14px; font-weight: 700; color: #111114;">Имя</label>
+<input id="r3-name" class="field" type="text" name="name" autocomplete="name" placeholder="Как к вам обращаться" required="">
+</div>
+<div style="display: flex; flex-direction: column; gap: 8px;">
+<label for="r3-email" style="font-size: 14px; font-weight: 700; color: #111114;">Рабочая почта</label>
+<input id="r3-email" class="field" type="email" name="email" autocomplete="email" placeholder="name@company.kz" required="">
+</div>
+<div style="display: flex; flex-direction: column; gap: 8px;">
+<label for="r3-company" style="font-size: 14px; font-weight: 700; color: #111114;">Компания</label>
+<input id="r3-company" class="field" type="text" name="company" autocomplete="organization" placeholder="Название компании" required="">
+</div>
+</div>
+<button class="submit" type="submit" style="margin-top: 6px; display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 60px; padding: 0 30px; border-radius: 999px; background: #111114; color: #FFFFFF; font-size: 17px; font-weight: 700;">Получить билет
+<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="M13 6l6 6-6 6"></path></svg>
+</button>
+</form>
+</sc-if>
+<sc-if value="{{ sent }}" hint-placeholder-val="{{ false }}">
+<div role="status" style="min-height: 380px; display: flex; flex-direction: column; justify-content: center; gap: 16px;">
+<svg aria-hidden="true" width="56" height="56" viewBox="0 0 24 24" fill="none" stroke="{{accent}}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><path d="M7.5 12.5l3 3 6-6.5"></path></svg>
+<h3 style="margin: 0; font-size: 30px; line-height: 1.15; font-weight: 800; letter-spacing: -0.02em; color: #111114;">Вы зарегистрированы</h3>
+<p style="margin: 0; font-size: 17px; line-height: 1.6; color: #55555E;">Ссылку на подключение пришлём на указанную рабочую почту.</p>
+</div>
+</sc-if>
+</div>
+</div>
+</div>
+</section>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"accent":{"editor":"color","default":"#E3000F","options":["#E3000F","#E31E24","#C8102E","#B5121B"]},"$preview":{"width":1440,"height":900}}'>
+class Component extends DCLogic {
+constructor(props) {
+super(props);
+this.state = { sent: false };
+}
+renderVals() {
+const sent = !!(this.state && this.state.sent);
+return {
+accent: this.props.accent ?? '#E3000F',
+sent: sent,
+notSent: !sent,
+submit: (e) => { if (e && e.preventDefault) e.preventDefault(); this.setState({ sent: true }); }
+};
+}
+}
+</script>
+</body>
+</html>

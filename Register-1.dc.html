@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>Регистрация — вариант 1</title>
+<script src="./_runtime/react.js"></script>
+<script src="./_runtime/react-dom.js"></script>
+<script src="./_runtime/support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;display=swap">
+<style>
+body{margin:0}
+a{color:#111114}a:hover{color:#4A4A52}
+.submit{border:0;cursor:pointer;font-family:'Manrope',system-ui,sans-serif;transition:filter .15s ease}
+.submit:hover{filter:brightness(0.93)}
+.field{width:100%;box-sizing:border-box;min-height:56px;padding:0 18px;border:1.5px solid #D4D4DA;border-radius:14px;background:#FFFFFF;font:500 17px 'Manrope',system-ui,sans-serif;color:#111114}
+.field::placeholder{color:#8A8A93}
+.field:focus{outline:none;border-color:#111114;box-shadow:0 0 0 3px rgba(17,17,20,0.12)}
+.submit:focus-visible{outline:2px solid #111114;outline-offset:3px}
+</style>
+</helmet>
+<section aria-labelledby="r1-h" style="background: #F1F1F5; color: #111114; font-family: 'Manrope', system-ui, sans-serif;">
+<div style="max-width: 1280px; margin: 0 auto; box-sizing: border-box; padding: 112px 40px; display: flex; flex-wrap: wrap; align-items: center; gap: 48px 72px;">
+<div style="flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 28px;">
+<span style="font-size: 14px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: #55555E;">10 декабря · 16:00–17:15 · Онлайн</span>
+<h2 id="r1-h" style="margin: 0; font-size: clamp(40px, 4.4vw, 64px); line-height: 1; font-weight: 800; letter-spacing: -0.035em;">Зарегистрируйтесь на <span style="color: {{accent}};">вебинар</span></h2>
+<ol style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 22px;">
+<li style="display: flex; align-items: flex-start; gap: 16px;">
+<span style="flex: 0 0 auto; display: inline-flex; align-items: center; justify-content: center; width: 48px; height: 48px; border-radius: 14px; background: #FFFFFF; color: {{accent}}; box-shadow: 0 6px 16px -8px rgba(40,40,80,0.25);"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"></rect><path d="M3.5 6.5l8.5 6 8.5-6"></path></svg></span>
+<div style="display: flex; flex-direction: column; gap: 4px; padding-top: 2px;">
+<span style="font-size: 18px; font-weight: 800;">Ссылка придёт на почту</span>
+<span style="font-size: 15px; line-height: 1.5; color: #55555E;">Отправим ссылку на подключение на рабочую почту, которую вы укажете.</span>
+</div>
+</li>
+<li style="display: flex; align-items: flex-start; gap: 16px;">
+<span style="flex: 0 0 auto; display: inline-flex; align-items: center; justify-content: center; width: 48px; height: 48px; border-radius: 14px; background: #FFFFFF; color: {{accent}}; box-shadow: 0 6px 16px -8px rgba(40,40,80,0.25);"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="12" rx="2"></rect><path d="M8 20h8M12 16v4"></path></svg></span>
+<div style="display: flex; flex-direction: column; gap: 4px; padding-top: 2px;">
+<span style="font-size: 18px; font-weight: 800;">Подключение онлайн</span>
+<span style="font-size: 15px; line-height: 1.5; color: #55555E;">10 декабря в 16:00 — подключайтесь из офиса или из дома.</span>
+</div>
+</li>
+<li style="display: flex; align-items: flex-start; gap: 16px;">
+<span style="flex: 0 0 auto; display: inline-flex; align-items: center; justify-content: center; width: 48px; height: 48px; border-radius: 14px; background: #FFFFFF; color: {{accent}}; box-shadow: 0 6px 16px -8px rgba(40,40,80,0.25);"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z"></path><path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8z"></path></svg></span>
+<div style="display: flex; flex-direction: column; gap: 4px; padding-top: 2px;">
+<span style="font-size: 18px; font-weight: 800;">Викторина в финале</span>
+<span style="font-size: 15px; line-height: 1.5; color: #55555E;">Оставайтесь до конца: викторина в Kahoot! и сюрприз для победителей.</span>
+</div>
+</li>
+</ol>
+</div>
+<div style="flex: 1 1 440px; min-width: 0; border-radius: 28px; background: #FFFFFF; padding: 40px; box-sizing: border-box; box-shadow: 0 0 0 1px rgba(20,20,40,0.05), 0 30px 60px -32px rgba(40,40,80,0.3); border-top: 6px solid {{accent}};">
+<sc-if value="{{ notSent }}" hint-placeholder-val="{{ true }}">
+<form onSubmit="{{ submit }}" style="display: flex; flex-direction: column; gap: 18px;">
+<div style="display: flex; flex-direction: column; gap: 6px; padding-bottom: 6px;">
+<span style="font-size: 24px; font-weight: 800; letter-spacing: -0.02em;">Ваши данные</span>
+<span style="font-size: 15px; color: #55555E;">Всего три поля.</span>
+</div>
+<div style="display: flex; flex-direction: column; gap: 18px;">
+<div style="display: flex; flex-direction: column; gap: 8px;">
+<label for="r1-name" style="font-size: 14px; font-weight: 700; color: #111114;">Имя</label>
+<input id="r1-name" class="field" type="text" name="name" autocomplete="name" placeholder="Как к вам обращаться" required="">
+</div>
+<div style="display: flex; flex-direction: column; gap: 8px;">
+<label for="r1-email" style="font-size: 14px; font-weight: 700; color: #111114;">Рабочая почта</label>
+<input id="r1-email" class="field" type="email" name="email" autocomplete="email" placeholder="name@company.kz" required="">
+</div>
+<div style="display: flex; flex-direction: column; gap: 8px;">
+<label for="r1-company" style="font-size: 14px; font-weight: 700; color: #111114;">Компания</label>
+<input id="r1-company" class="field" type="text" name="company" autocomplete="organization" placeholder="Название компании" required="">
+</div>
+</div>
+<button class="submit" type="submit" style="margin-top: 6px; display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 60px; padding: 0 30px; border-radius: 999px; background: {{accent}}; color: #FFFFFF; font-size: 17px; font-weight: 700;">Зарегистрироваться
+<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="M13 6l6 6-6 6"></path></svg>
+</button>
+</form>
+</sc-if>
+<sc-if value="{{ sent }}" hint-placeholder-val="{{ false }}">
+<div role="status" style="min-height: 420px; display: flex; flex-direction: column; justify-content: center; gap: 16px;">
+<svg aria-hidden="true" width="56" height="56" viewBox="0 0 24 24" fill="none" stroke="{{accent}}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><path d="M7.5 12.5l3 3 6-6.5"></path></svg>
+<h3 style="margin: 0; font-size: 30px; line-height: 1.15; font-weight: 800; letter-spacing: -0.02em; color: #111114;">Вы зарегистрированы</h3>
+<p style="margin: 0; font-size: 17px; line-height: 1.6; color: #55555E;">Ссылку на подключение пришлём на указанную рабочую почту.</p>
+</div>
+</sc-if>
+</div>
+</div>
+</section>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"accent":{"editor":"color","default":"#E3000F","options":["#E3000F","#E31E24","#C8102E","#B5121B"]},"$preview":{"width":1440,"height":940}}'>
+class Component extends DCLogic {
+constructor(props) {
+super(props);
+this.state = { sent: false };
+}
+renderVals() {
+const sent = !!(this.state && this.state.sent);
+return {
+accent: this.props.accent ?? '#E3000F',
+sent: sent,
+notSent: !sent,
+submit: (e) => { if (e && e.preventDefault) e.preventDefault(); this.setState({ sent: true }); }
+};
+}
+}
+</script>
+</body>
+</html>

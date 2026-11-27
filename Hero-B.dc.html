@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>Hero B — AI &amp; 1С</title>
+<script src="./_runtime/react.js"></script>
+<script src="./_runtime/react-dom.js"></script>
+<script src="./_runtime/support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700;800&amp;family=Inter:wght@400;500;600;700&amp;display=swap">
+<style>
+body{margin:0}
+a{color:#F4F4F6}a:hover{color:#FFFFFF}
+a:focus-visible{outline:2px solid #FFFFFF;outline-offset:3px}
+.nav{text-decoration:none;color:#C9C9D1}
+.nav:hover{color:#FFFFFF}
+.btn{text-decoration:none;transition:filter .15s ease, background-color .15s ease}
+.btn:hover{filter:brightness(1.1)}
+.ghost:hover{background-color:#1F1F25}
+</style>
+</helmet>
+<div style="min-height: 860px; box-sizing: border-box; background: #0D0D10; color: #F4F4F6; font-family: 'Inter', system-ui, sans-serif; display: flex; flex-direction: column;">
+<header style="max-width: 1280px; width: 100%; margin: 0 auto; box-sizing: border-box; padding: 28px 40px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px 40px;">
+<div style="display: flex; align-items: center; gap: 14px; font-size: 16px; font-weight: 700;">
+<span style="letter-spacing: 0.06em;">AYACOM</span>
+<span aria-hidden="true" style="color: #55555E; font-weight: 400;">×</span>
+<span>Microsoft</span>
+<span aria-hidden="true" style="color: #55555E; font-weight: 400;">×</span>
+<span>Solvas</span>
+</div>
+<nav aria-label="Разделы страницы" style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px 32px; font-size: 15px; font-weight: 500;">
+<a class="nav" href="#about">О вебинаре</a>
+<a class="nav" href="#program">Программа</a>
+<a class="nav" href="#speakers">Спикеры</a>
+<a class="btn ghost" href="#register" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 20px; border-radius: 10px; border: 1px solid #3A3A42; color: #FFFFFF; font-weight: 600; box-sizing: border-box;">Регистрация</a>
+</nav>
+</header>
+<main style="flex: 1; max-width: 1280px; width: 100%; margin: 0 auto; box-sizing: border-box; padding: 48px 40px 80px; display: flex; flex-wrap: wrap; align-items: center; gap: 56px 64px;">
+<div style="flex: 999 1 560px; min-width: 0; display: flex; flex-direction: column; gap: 26px;">
+<div style="display: inline-flex; align-self: flex-start; align-items: center; gap: 10px; min-height: 34px; padding: 0 14px; border-radius: 999px; background: #1A1A20; border: 1px solid #2C2C34; font-size: 13px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: #E4E4EA;">
+<span aria-hidden="true" style="width: 8px; height: 8px; border-radius: 50%; background: {{accentLight}};"></span>
+Онлайн-вебинар
+</div>
+<h1 style="margin: 0; font-family: 'Unbounded', 'Inter', sans-serif; font-size: clamp(80px, 10vw, 148px); line-height: 0.95; font-weight: 800; letter-spacing: -0.03em;">AI <span style="color: {{accent}};">&amp;</span> 1С</h1>
+<p style="margin: 0; max-width: 620px; font-family: 'Unbounded', 'Inter', sans-serif; font-size: clamp(20px, 2vw, 28px); line-height: 1.3; font-weight: 500;">От бизнес-данных к бизнес-решениям вместе с Microsoft</p>
+<p style="margin: 0; max-width: 560px; font-size: 17px; line-height: 1.65; color: #A9A9B3;">Как понять, что стоит за цифрами в отчёте 1С? На практическом примере разберём, как поставить вопрос к данным, проверить ответ AI и использовать его для принятия решения.</p>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 10px 22px; font-size: 15px; font-weight: 600; color: #E4E4EA;">
+<span style="display: inline-flex; align-items: center; gap: 8px;">
+<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"></rect><path d="M16 3v4M8 3v4M3 10h18"></path></svg>
+10 декабря 2026
+</span>
+<span style="display: inline-flex; align-items: center; gap: 8px;">
+<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"></circle><path d="M12 7v5l3 2"></path></svg>
+16:00–17:15
+</span>
+<span style="display: inline-flex; align-items: center; gap: 8px;">
+<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="12" rx="2"></rect><path d="M8 20h8M12 16v4"></path></svg>
+Онлайн
+</span>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 12px; padding-top: 6px;">
+<a class="btn" href="#register" style="display: inline-flex; align-items: center; gap: 10px; min-height: 56px; padding: 0 28px; border-radius: 12px; background: {{accent}}; color: #FFFFFF; font-size: 16px; font-weight: 700;">Зарегистрироваться
+<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="M13 6l6 6-6 6"></path></svg>
+</a>
+<a class="btn ghost" href="#program" style="display: inline-flex; align-items: center; min-height: 56px; padding: 0 28px; border-radius: 12px; border: 1px solid #3A3A42; color: #FFFFFF; font-size: 16px; font-weight: 600; box-sizing: border-box;">Смотреть программу</a>
+</div>
+</div>
+<div aria-label="Схема: отчёт 1С, вопрос к данным, проверка ответа AI" role="img" style="flex: 1 1 380px; min-width: 0; max-width: 500px; display: flex; flex-direction: column; gap: 14px;">
+<div style="background: #16161B; border: 1px solid #2A2A31; border-radius: 18px; padding: 22px 24px; display: flex; flex-direction: column; gap: 18px;">
+<div style="display: flex; align-items: center; justify-content: space-between; gap: 12px;">
+<span style="font-size: 13px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #9A9AA4;">Отчёт 1С · Продажи</span>
+<span style="font-size: 12px; font-weight: 600; color: #9A9AA4;">01</span>
+</div>
+<div aria-hidden="true" style="display: flex; align-items: flex-end; gap: 10px; height: 120px;">
+<div style="flex: 1; height: 46%; background: #2E2E36; border-radius: 6px 6px 2px 2px;"></div>
+<div style="flex: 1; height: 58%; background: #2E2E36; border-radius: 6px 6px 2px 2px;"></div>
+<div style="flex: 1; height: 52%; background: #2E2E36; border-radius: 6px 6px 2px 2px;"></div>
+<div style="flex: 1; height: 70%; background: #2E2E36; border-radius: 6px 6px 2px 2px;"></div>
+<div style="flex: 1; height: 64%; background: #2E2E36; border-radius: 6px 6px 2px 2px;"></div>
+<div style="flex: 1; height: 92%; background: {{accent}}; border-radius: 6px 6px 2px 2px;"></div>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 8px;">
+<span style="padding: 6px 12px; border-radius: 999px; background: #22222A; font-size: 13px; color: #D4D4DC;">по товарам</span>
+<span style="padding: 6px 12px; border-radius: 999px; background: #22222A; font-size: 13px; color: #D4D4DC;">по клиентам</span>
+<span style="padding: 6px 12px; border-radius: 999px; background: #22222A; font-size: 13px; color: #D4D4DC;">по периодам</span>
+</div>
+</div>
+<div style="align-self: flex-end; max-width: 86%; background: {{accent}}; color: #FFFFFF; border-radius: 18px 18px 4px 18px; padding: 16px 20px; display: flex; flex-direction: column; gap: 4px;">
+<span style="font-size: 12px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase;">02 · Вопрос к данным</span>
+<span style="font-size: 18px; font-weight: 600; line-height: 1.35;">За счёт чего изменились продажи?</span>
+</div>
+<div style="background: #16161B; border: 1px solid #2A2A31; border-radius: 18px; padding: 20px 24px; display: flex; flex-direction: column; gap: 12px;">
+<span style="font-size: 13px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #9A9AA4;">03 · Проверка ответа AI</span>
+<div style="display: flex; align-items: center; gap: 10px; font-size: 15px; color: #E4E4EA;">
+<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#5FD38D" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"></circle><path d="M8 12.5l2.5 2.5L16 9.5"></path></svg>
+Сверено с исходным отчётом
+</div>
+<div style="display: flex; align-items: center; gap: 10px; font-size: 15px; color: #E4E4EA;">
+<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="{{accentLight}}" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"></circle><path d="M12 7.5v5.5"></path><path d="M12 16.5h.01"></path></svg>
+Для этого вывода пока мало данных
+</div>
+</div>
+</div>
+</main>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"accent":{"editor":"color","default":"#E31E24","options":["#E31E24","#C8102E","#D7262B","#B5121B"]},"$preview":{"width":1440,"height":860}}'>
+class Component extends DCLogic {
+renderVals() {
+return { accent: this.props.accent ?? '#E31E24', accentLight: '#FF5A5F' };
+}
+}
+</script>
+</body>
+</html>

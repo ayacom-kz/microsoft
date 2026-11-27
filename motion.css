@@ -1,0 +1,78 @@
+:root { --settle: cubic-bezier(.22,.72,.24,1); }
+@keyframes arrive { from { opacity: 0; translate: 0 var(--rise,16px); } to { opacity: 1; translate: 0 0; } }
+@keyframes settle-photo { from { transform: scale(1.035); } to { transform: scale(1); } }
+@keyframes draw-rule { from { scale: 0 1; } to { scale: 1 1; } }
+@keyframes gift-pop { 0% { opacity: 0; transform: translateY(28px) scale(.86) rotate(-6deg); } 60% { opacity: 1; transform: translateY(-6px) scale(1.03) rotate(2deg); } 100% { transform: none; } }
+@keyframes gift-float { 0%,100% { translate: 0 0; } 50% { translate: 0 -10px; } }
+
+/* Интерактивный подарок (красный блок «Самым внимательным — подарки!») */
+.gift3d { position: relative; width: 190px; aspect-ratio: 1; padding: 0; border: 0; background: none; cursor: pointer; perspective: 850px; touch-action: manipulation; border-radius: 27%; -webkit-tap-highlight-color: transparent; font: inherit; }
+.gift3d:focus-visible { outline: 3px solid #17171c; outline-offset: 15px; }
+.gift3d-tile { position: absolute; inset: 0; display: block; border-radius: 27%; background: linear-gradient(150deg, #fff 4%, #fff8f9 44%, #ffe5e9 100%); box-shadow: inset 1px 2px 2px #fff, inset -1px -2px 3px #ffe2e4, 0 2px #f4c4c9, 0 4px #efb9bf, 0 7px #e9a7b0, 0 10px #d48a95, 4px 21px 23px -12px #82001580; transform-style: preserve-3d; transform: rotateX(var(--x,7deg)) rotateY(var(--y,-9deg)); transition: transform .14s ease-out; }
+.gift3d svg { position: absolute; width: 66%; height: 66%; left: 17%; top: 16%; overflow: visible; transform: translateZ(12px); filter: drop-shadow(1px 4px 2px #92001840); }
+.gift3d-lid { transition: transform .48s cubic-bezier(.2,.8,.25,1); transform-origin: 52px 45px; }
+.gift3d[aria-pressed="true"] .gift3d-lid { transform: translate(2px,-13px) rotate(-9deg); }
+.gift3d-badge { position: absolute; right: -8%; top: -7%; display: grid; place-items: center; width: 30%; aspect-ratio: 1; border-radius: 50%; background: radial-gradient(ellipse at 33% 16%, #494852, #202026 53%, #121217); box-shadow: inset 0 1px 2px #ffffff50, 1px 3px #08080b, 3px 8px 9px #64001230; color: #fff; font: 700 30px/1 Arial, sans-serif; transform: translateZ(22px); }
+/* 3D Copilot (тёмный блок «Гарантированный бонус») — по файлу copilot-3d.html, на чёрном фоне */
+.copilot3d { width: 170px; }
+.copilot3d .gift3d-tile { box-shadow: inset 1px 2px 2px #fff, inset -1px -2px 3px #ffe2e4, 0 2px #f4c4c9, 0 4px #efb9bf, 0 7px #e9a7b0, 0 10px #d48a95, 4px 22px 26px -10px #000000b0; }
+.copilot3d svg { width: 52%; height: 52%; left: 24%; top: 24%; filter: drop-shadow(0 1px 0 #714d9c) drop-shadow(0 2px 0 #9c77ad) drop-shadow(1px 5px 3px #49254d38); transition: transform .48s cubic-bezier(.2,.8,.25,1); }
+.copilot3d[aria-pressed="true"] svg { transform: translate3d(0,-5%,35px) rotateY(-16deg) rotateZ(-6deg) scale(1.06); }
+.copilot3d .gift3d-badge { font-size: 26px; box-shadow: inset 0 1px 2px #ffffff50, 1px 3px #08080b, 0 0 0 2px #ffffff26, 3px 8px 9px #00000060; }
+@media (prefers-reduced-motion: reduce) {
+  .gift3d-tile { transform: none; } .gift3d-tile, .gift3d-lid, .copilot3d svg { transition: none; }
+  .copilot3d[aria-pressed="true"] svg { transform: translateZ(12px); filter: brightness(1.08); }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html { scroll-behavior: smooth; }
+  .hero { position: relative; isolation: isolate; overflow: clip; }
+  .hero::before { content: ""; position: absolute; inset: 0; z-index: -1; background: inherit; animation: settle-photo 1.45s var(--settle) backwards; }
+  .hero header, .hero-copy > * { animation: arrive 680ms var(--settle) var(--delay,0ms) backwards; }
+  .hero header { --rise: -6px; }
+  .hero-copy > :nth-child(2) { --delay: 65ms; --rise: 22px; }
+  .hero-copy > :nth-child(3) { --delay: 115ms; }
+  .hero-copy > :nth-child(4) { --delay: 155ms; }
+  .hero-copy > :nth-child(5) { --delay: 205ms; }
+  .hero-copy > :nth-child(6) { --delay: 250ms; }
+  .hero-bonus { animation: arrive 700ms var(--settle) 330ms backwards; }
+  .hero header + div { transform-origin: left; animation: draw-rule 850ms var(--settle) backwards; }
+  .awaiting-view:not(:focus-within) { opacity: 0; }
+  .in-view { animation: arrive 600ms var(--settle) var(--delay,0ms) backwards; }
+  .in-view:focus-within, .hero-copy > :focus-within { animation: none; }
+  .btn, .submit { transition: transform 230ms var(--settle), filter 230ms ease; }
+  .btn svg, .submit svg { transition: transform 230ms var(--settle); }
+  .field { transition: border-color 180ms ease, box-shadow 180ms ease; }
+  .nav { background: linear-gradient(currentColor,currentColor) left bottom / 0 1px no-repeat; transition: background-size 220ms var(--settle); }
+
+  /* Подарок: появление «из коробки», лёгкое парение, реакция на наведение */
+  .gift-art { animation: gift-float 4.2s ease-in-out 1.2s infinite; }
+  .gift-card.in-view .gift-art { animation: gift-pop 900ms var(--settle) 120ms backwards, gift-float 4.2s ease-in-out 1.2s infinite; }
+  .gift-art > * { transition: transform 420ms var(--settle); }
+  .hero-bonus .gift-art { animation-duration: 3.6s; }
+  .tile-art { transition: transform 420ms var(--settle); }
+
+  @media (hover:hover) {
+    .btn:hover, .submit:hover { transform: translateY(-2px); }
+    .btn:hover svg, .submit:hover svg { transform: translateX(3px); }
+    .btn:hover svg.down { transform: translateY(3px); }
+    .nav:hover { background-size: 100% 1px; }
+    .hero-bonus:hover .gift-art > * { transform: scale(1.06) rotate(-4deg); }
+    a.bcard:hover .tile-art { transform: scale(1.05) rotate(-3deg); }
+  }
+  .btn:active, .submit:active { transform: scale(.985); }
+}
+
+@media (max-width:600px) {
+  .hero header, .hero > div:last-child, section[id] > div, footer > div { padding-inline: 20px !important; }
+  .hero h1 { font-size: clamp(68px,18vw,88px) !important; }
+  #about .benefits { grid-template-columns: minmax(0,1fr) !important; }
+  #program ol > li { grid-template-columns: 62px 22px minmax(0,1fr) !important; }
+  #program ol > li > div:first-child > span:first-child, #program ol > li > span:first-child { font-size: 18px !important; }
+  #program ol > li > div:nth-child(2) > span { transform: scale(.7); }
+  #program ol > li > div:last-child { padding-inline: 16px !important; overflow-wrap: break-word; hyphens: auto; }
+  #program ol > li h3 { font-size: 20px !important; }
+  #program ol > li > div:last-child > div:first-child { gap: 10px !important; }
+  #program ol > li > div:last-child > div:first-child > span[aria-hidden] { width: 40px !important; height: 40px !important; border-radius: 12px !important; }
+  #program .timeline-rule { left: 72px !important; }
+}

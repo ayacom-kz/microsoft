@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>Программа — вариант 3</title>
+<script src="./_runtime/react.js"></script>
+<script src="./_runtime/react-dom.js"></script>
+<script src="./_runtime/support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;display=swap">
+<style>
+body{margin:0}
+a{color:#111114}a:hover{color:#4A4A52}
+a:focus-visible,button:focus-visible{outline:2px solid #111114;outline-offset:3px}
+.btn{text-decoration:none;transition:filter .15s ease}
+.btn:hover{filter:brightness(0.92)}
+.tab{transition:background-color .15s ease, color .15s ease}
+.tab:hover{filter:brightness(0.97)}
+</style>
+</helmet>
+<section aria-labelledby="p3-h" style="background: #FFFFFF; color: #111114; font-family: 'Manrope', system-ui, sans-serif;">
+<div style="max-width: 1280px; margin: 0 auto; box-sizing: border-box; padding: 112px 40px; display: flex; flex-direction: column; gap: 48px;">
+
+<div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 20px 48px;">
+<div style="display: flex; flex-direction: column; gap: 18px;">
+<span style="font-size: 14px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: #55555E;">10 декабря · 16:00–17:15 · Онлайн</span>
+<h2 id="p3-h" style="margin: 0; font-size: clamp(40px, 4.4vw, 64px); line-height: 1; font-weight: 800; letter-spacing: -0.035em;">Программа <span style="color: {{accent}};">вебинара</span></h2>
+</div>
+<p style="margin: 0; max-width: 400px; font-size: 17px; line-height: 1.6; color: #55555E;">Нажмите на часть программы, чтобы увидеть подробности.</p>
+</div>
+
+<div style="display: flex; flex-wrap: wrap; align-items: stretch; gap: 20px;">
+<div style="flex: 1 1 400px; min-width: 0; display: flex; flex-direction: column; gap: 20px;">
+<ol style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 10px;">
+<li>
+<button type="button" class="tab" onClick="{{ t1.pick }}" aria-pressed="{{ t1.pressed }}" aria-controls="p3-panel" style="width: 100%; min-height: 88px; box-sizing: border-box; padding: 18px 22px; border: 0; border-radius: 20px; background: {{ t1.bg }}; color: {{ t1.fg }}; display: grid; grid-template-columns: 48px minmax(0, 1fr) auto; align-items: center; gap: 16px; text-align: left; cursor: pointer; font-family: 'Manrope', system-ui, sans-serif;">
+<span style="font-size: 26px; font-weight: 800; letter-spacing: -0.03em; font-variant-numeric: tabular-nums;">01</span>
+<span style="display: flex; flex-direction: column; gap: 4px; min-width: 0;">
+<span style="font-size: 19px; font-weight: 800; line-height: 1.2;">Введение</span>
+<span style="font-size: 14px; font-weight: 600; color: {{ t1.sub }}; font-variant-numeric: tabular-nums;">16:00–16:10</span>
+</span>
+<span style="display: inline-flex; align-items: center; min-height: 28px; padding: 0 12px; border-radius: 999px; background: {{ t1.chipBg }}; color: {{ t1.chipFg }}; font-size: 13px; font-weight: 800;">10 мин</span>
+</button>
+</li>
+<li>
+<button type="button" class="tab" onClick="{{ t2.pick }}" aria-pressed="{{ t2.pressed }}" aria-controls="p3-panel" style="width: 100%; min-height: 88px; box-sizing: border-box; padding: 18px 22px; border: 0; border-radius: 20px; background: {{ t2.bg }}; color: {{ t2.fg }}; display: grid; grid-template-columns: 48px minmax(0, 1fr) auto; align-items: center; gap: 16px; text-align: left; cursor: pointer; font-family: 'Manrope', system-ui, sans-serif;">
+<span style="font-size: 26px; font-weight: 800; letter-spacing: -0.03em; font-variant-numeric: tabular-nums;">02</span>
+<span style="display: flex; flex-direction: column; gap: 4px; min-width: 0;">
+<span style="font-size: 19px; font-weight: 800; line-height: 1.2;">AI и бизнес-данные</span>
+<span style="font-size: 14px; font-weight: 600; color: {{ t2.sub }}; font-variant-numeric: tabular-nums;">16:10–16:30</span>
+</span>
+<span style="display: inline-flex; align-items: center; min-height: 28px; padding: 0 12px; border-radius: 999px; background: {{ t2.chipBg }}; color: {{ t2.chipFg }}; font-size: 13px; font-weight: 800;">20 мин</span>
+</button>
+</li>
+<li>
+<button type="button" class="tab" onClick="{{ t3.pick }}" aria-pressed="{{ t3.pressed }}" aria-controls="p3-panel" style="width: 100%; min-height: 88px; box-sizing: border-box; padding: 18px 22px; border: 0; border-radius: 20px; background: {{ t3.bg }}; color: {{ t3.fg }}; display: grid; grid-template-columns: 48px minmax(0, 1fr) auto; align-items: center; gap: 16px; text-align: left; cursor: pointer; font-family: 'Manrope', system-ui, sans-serif;">
+<span style="font-size: 26px; font-weight: 800; letter-spacing: -0.03em; font-variant-numeric: tabular-nums;">03</span>
+<span style="display: flex; flex-direction: column; gap: 4px; min-width: 0;">
+<span style="font-size: 19px; font-weight: 800; line-height: 1.2;">Практический разбор</span>
+<span style="font-size: 14px; font-weight: 600; color: {{ t3.sub }}; font-variant-numeric: tabular-nums;">16:30–17:00 · главная часть</span>
+</span>
+<span style="display: inline-flex; align-items: center; min-height: 28px; padding: 0 12px; border-radius: 999px; background: {{ t3.chipBg }}; color: {{ t3.chipFg }}; font-size: 13px; font-weight: 800;">30 мин</span>
+</button>
+</li>
+<li>
+<button type="button" class="tab" onClick="{{ t4.pick }}" aria-pressed="{{ t4.pressed }}" aria-controls="p3-panel" style="width: 100%; min-height: 88px; box-sizing: border-box; padding: 18px 22px; border: 0; border-radius: 20px; background: {{ t4.bg }}; color: {{ t4.fg }}; display: grid; grid-template-columns: 48px minmax(0, 1fr) auto; align-items: center; gap: 16px; text-align: left; cursor: pointer; font-family: 'Manrope', system-ui, sans-serif;">
+<span style="font-size: 26px; font-weight: 800; letter-spacing: -0.03em; font-variant-numeric: tabular-nums;">04</span>
+<span style="display: flex; flex-direction: column; gap: 4px; min-width: 0;">
+<span style="font-size: 19px; font-weight: 800; line-height: 1.2;">Вопросы участников</span>
+<span style="font-size: 14px; font-weight: 600; color: {{ t4.sub }}; font-variant-numeric: tabular-nums;">17:00–17:15</span>
+</span>
+<span style="display: inline-flex; align-items: center; min-height: 28px; padding: 0 12px; border-radius: 999px; background: {{ t4.chipBg }}; color: {{ t4.chipFg }}; font-size: 13px; font-weight: 800;">15 мин</span>
+</button>
+</li>
+</ol>
+<a class="btn" href="#register" style="align-self: flex-start; margin-top: auto; display: inline-flex; align-items: center; gap: 10px; min-height: 56px; padding: 0 30px; border-radius: 999px; background: {{accent}}; color: #FFFFFF; font-size: 17px; font-weight: 700;">Зарегистрироваться
+<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="M13 6l6 6-6 6"></path></svg>
+</a>
+</div>
+<div id="p3-panel" aria-live="polite" style="flex: 1.25 1 480px; min-width: 0; min-height: 640px; border-radius: 28px; background: linear-gradient(180deg, #FFFFFF 0%, #EEEFF5 42%, #EEEFF5 100%); box-shadow: 0 0 0 1px rgba(20,20,40,0.05), 0 24px 48px -28px rgba(40,40,80,0.28); overflow: hidden;">
+<sc-if value="{{ is1 }}" hint-placeholder-val="{{ false }}">
+<div style="display: flex; flex-direction: column; height: 100%;">
+<div style="padding: 36px 40px 0; display: flex; flex-direction: column; gap: 14px;">
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 10px;">
+<span style="font-size: 13px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: #5E5E68;">Часть 1 из 4</span>
+<span style="display: inline-flex; align-items: center; min-height: 28px; padding: 0 12px; border-radius: 999px; background: #FFFFFF; color: #111114; font-size: 13px; font-weight: 800; font-variant-numeric: tabular-nums;">16:00–16:10 · 10 мин</span>
+</div>
+<h3 style="margin: 0; font-size: 36px; line-height: 1.1; font-weight: 800; letter-spacing: -0.025em;">Введение</h3>
+<p style="margin: 0; max-width: 520px; font-size: 17px; line-height: 1.6; color: #4A4A53;">Представим спикеров и задачу, которую разберём на вебинаре.</p>
+</div>
+<img src="./assets/82345a559eedac6e402568ec0130a7c5.jpg" alt="Два облачка диалога: стеклянное и красное" style="display: block; width: 100%; max-width: 560px; margin: auto auto 0; aspect-ratio: 3 / 2; object-fit: cover;">
+</div>
+</sc-if>
+<sc-if value="{{ is2 }}" hint-placeholder-val="{{ false }}">
+<div style="display: flex; flex-direction: column; height: 100%;">
+<div style="padding: 36px 40px 0; display: flex; flex-direction: column; gap: 14px;">
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 10px;">
+<span style="font-size: 13px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: #5E5E68;">Часть 2 из 4</span>
+<span style="display: inline-flex; align-items: center; min-height: 28px; padding: 0 12px; border-radius: 999px; background: #FFFFFF; color: #111114; font-size: 13px; font-weight: 800; font-variant-numeric: tabular-nums;">16:10–16:30 · 20 мин</span>
+</div>
+<h3 style="margin: 0; font-size: 36px; line-height: 1.1; font-weight: 800; letter-spacing: -0.025em;">AI и бизнес-данные</h3>
+<p style="margin: 0; max-width: 520px; font-size: 17px; line-height: 1.6; color: #4A4A53;">Сформулируем вопрос к отчёту 1С. Определим, какие показатели понадобятся для ответа и какую часть анализа можно поручить AI.</p>
+</div>
+<img src="./assets/dcfd60432a0346d22427348b76e898d8.jpg" alt="Красная папка с логотипом 1С перед стопкой стеклянных папок" style="display: block; width: 100%; max-width: 560px; margin: auto auto 0; aspect-ratio: 3 / 2; object-fit: cover;">
+</div>
+</sc-if>
+<sc-if value="{{ is3 }}" hint-placeholder-val="{{ true }}">
+<div style="display: flex; flex-direction: column; height: 100%;">
+<div style="padding: 36px 40px 0; display: flex; flex-direction: column; gap: 14px;">
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 10px;">
+<span style="font-size: 13px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: #5E5E68;">Часть 3 из 4</span>
+<span style="display: inline-flex; align-items: center; min-height: 28px; padding: 0 12px; border-radius: 999px; background: {{accent}}; color: #FFFFFF; font-size: 13px; font-weight: 800; font-variant-numeric: tabular-nums;">16:30–17:00 · 30 мин</span>
+</div>
+<h3 style="margin: 0; font-size: 36px; line-height: 1.1; font-weight: 800; letter-spacing: -0.025em;">Практический разбор</h3>
+<p style="margin: 0; max-width: 520px; font-size: 17px; line-height: 1.6; color: #4A4A53;">Пройдём путь от исходного отчёта до вывода. Составим запрос, разберём ответ AI и сверим его с цифрами. Обсудим, что стоит уточнить перед принятием решения.</p>
+</div>
+<img src="./assets/3d9072e5c23b0cb2899930f5649421fd.jpg" alt="Стеклянная плитка с надписью AI рядом с плиткой с графиком" style="display: block; width: 100%; max-width: 560px; margin: auto auto 0; aspect-ratio: 3 / 2; object-fit: cover;">
+</div>
+</sc-if>
+<sc-if value="{{ is4 }}" hint-placeholder-val="{{ false }}">
+<div style="display: flex; flex-direction: column; height: 100%;">
+<div style="padding: 36px 40px 0; display: flex; flex-direction: column; gap: 14px;">
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 10px;">
+<span style="font-size: 13px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: #5E5E68;">Часть 4 из 4</span>
+<span style="display: inline-flex; align-items: center; min-height: 28px; padding: 0 12px; border-radius: 999px; background: #FFFFFF; color: #111114; font-size: 13px; font-weight: 800; font-variant-numeric: tabular-nums;">17:00–17:15 · 15 мин</span>
+</div>
+<h3 style="margin: 0; font-size: 36px; line-height: 1.1; font-weight: 800; letter-spacing: -0.025em;">Вопросы участников</h3>
+<p style="margin: 0; max-width: 520px; font-size: 17px; line-height: 1.6; color: #4A4A53;">Обсудим ваши задачи и сценарии применения Microsoft 365 Copilot в повседневной работе.</p>
+</div>
+<img src="./assets/82345a559eedac6e402568ec0130a7c5.jpg" alt="Два облачка диалога: стеклянное и красное" style="display: block; width: 100%; max-width: 560px; margin: auto auto 0; aspect-ratio: 3 / 2; object-fit: cover;">
+</div>
+</sc-if>
+</div>
+</div>
+
+</div>
+</section>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"accent":{"editor":"color","default":"#E3000F","options":["#E3000F","#E31E24","#C8102E","#B5121B"]},"$preview":{"width":1440,"height":1000}}'>
+class Component extends DCLogic {
+constructor(props) {
+super(props);
+this.state = { active: 3 };
+}
+renderVals() {
+const accent = this.props.accent ?? '#E3000F';
+const active = (this.state && this.state.active) || 3;
+const tab = (n) => {
+const on = active === n;
+return {
+pressed: on ? 'true' : 'false',
+bg: on ? accent : '#F4F4F7',
+fg: on ? '#FFFFFF' : '#111114',
+sub: on ? '#FFFFFF' : '#5E5E68',
+chipBg: on ? '#FFFFFF' : '#FDE3E5',
+chipFg: on ? '#111114' : '#B8000C',
+pick: () => this.setState({ active: n })
+};
+};
+return {
+accent: accent,
+t1: tab(1), t2: tab(2), t3: tab(3), t4: tab(4),
+is1: active === 1, is2: active === 2, is3: active === 3, is4: active === 4
+};
+}
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,351 @@
+{
+  "artboards": [
+    {
+      "file": "Main.dc.html",
+      "x": 0,
+      "y": 0,
+      "w": 1440,
+      "h": 5880,
+      "title": "A · Полный лендинг",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    {
+      "file": "Hero-B.dc.html",
+      "x": 1520,
+      "y": 0,
+      "w": 1440,
+      "h": 860,
+      "title": "B · Тёмный: данные → вопрос → ответ",
+      "expand": "fill"
+    },
+    {
+      "file": "Hero-C.dc.html",
+      "x": 3040,
+      "y": 0,
+      "w": 1440,
+      "h": 860,
+      "title": "C · Красная плашка с датой",
+      "expand": "fill"
+    },
+    {
+      "file": "Program-1.dc.html",
+      "x": 1520,
+      "y": 1300,
+      "w": 1440,
+      "h": 1180,
+      "title": "Программа · 1 · Вертикальный таймлайн",
+      "expand": "fill"
+    },
+    {
+      "file": "Program-2.dc.html",
+      "x": 3040,
+      "y": 1300,
+      "w": 1440,
+      "h": 960,
+      "title": "Программа · 2 · Тёмный трек из 4 шагов",
+      "expand": "fill"
+    },
+    {
+      "file": "Program-3.dc.html",
+      "x": 4560,
+      "y": 1300,
+      "w": 1440,
+      "h": 1000,
+      "title": "Программа · 3 · Вкладки с иллюстрацией",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    {
+      "file": "Speakers-1.dc.html",
+      "x": 1520,
+      "y": 2900,
+      "w": 1440,
+      "h": 1320,
+      "title": "Спикеры · 1 · Крупные портреты",
+      "expand": "fill"
+    },
+    {
+      "file": "Speakers-2.dc.html",
+      "x": 3040,
+      "y": 2900,
+      "w": 1440,
+      "h": 1060,
+      "title": "Спикеры · 2 · Дуэт Microsoft × Solvas",
+      "expand": "fill"
+    },
+    {
+      "file": "Speakers-3.dc.html",
+      "x": 4560,
+      "y": 2900,
+      "w": 1440,
+      "h": 900,
+      "title": "Спикеры · 3 · Красная секция",
+      "expand": "fill"
+    },
+    {
+      "file": "Register-1.dc.html",
+      "x": 1520,
+      "y": 4640,
+      "w": 1440,
+      "h": 940,
+      "title": "Регистрация · 1 · Форма и «что дальше»",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    {
+      "file": "Register-2.dc.html",
+      "x": 3040,
+      "y": 4640,
+      "w": 1440,
+      "h": 820,
+      "title": "Регистрация · 2 · Тёмный блок, форма в строку",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    {
+      "file": "Register-3.dc.html",
+      "x": 4560,
+      "y": 4640,
+      "w": 1440,
+      "h": 900,
+      "title": "Регистрация · 3 · Билет",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    {
+      "file": "Hero-D1.dc.html",
+      "x": 0,
+      "y": 6000,
+      "w": 1440,
+      "h": 860,
+      "title": "D1 · Изображение в карточке + факты",
+      "expand": "fill"
+    },
+    {
+      "file": "Hero-D2.dc.html",
+      "x": 1520,
+      "y": 6000,
+      "w": 1440,
+      "h": 900,
+      "title": "D2 · Спикеры в первом экране",
+      "expand": "fill"
+    },
+    {
+      "file": "Hero-D3.dc.html",
+      "x": 3040,
+      "y": 6000,
+      "w": 1440,
+      "h": 860,
+      "title": "D3 · Красный монолит",
+      "expand": "fill"
+    },
+    {
+      "file": "Hero-D4.dc.html",
+      "x": 4560,
+      "y": 6000,
+      "w": 1440,
+      "h": 860,
+      "title": "D4 · Бенто из 3D-иллюстраций",
+      "expand": "fill"
+    },
+    {
+      "file": "Hero-D5.dc.html",
+      "x": 6080,
+      "y": 6000,
+      "w": 1440,
+      "h": 900,
+      "title": "D5 · Билет-регистрация сразу в hero",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    {
+      "file": "Invite-A4.dc.html",
+      "x": 6080,
+      "y": 0,
+      "w": 794,
+      "h": 1123,
+      "title": "Приглашение по email · A4",
+      "paper": "a4"
+    },
+    {
+      "file": "Carousel-1.dc.html",
+      "x": 0,
+      "y": 7300,
+      "w": 1080,
+      "h": 1350,
+      "title": "Карусель 1/6 · Обложка"
+    },
+    {
+      "file": "Carousel-2.dc.html",
+      "x": 1160,
+      "y": 7300,
+      "w": 1080,
+      "h": 1350,
+      "title": "Карусель 2/6 · Вопрос"
+    },
+    {
+      "file": "Carousel-3.dc.html",
+      "x": 2320,
+      "y": 7300,
+      "w": 1080,
+      "h": 1350,
+      "title": "Карусель 3/6 · Что даст вебинар"
+    },
+    {
+      "file": "Carousel-4.dc.html",
+      "x": 3480,
+      "y": 7300,
+      "w": 1080,
+      "h": 1350,
+      "title": "Карусель 4/6 · Программа"
+    },
+    {
+      "file": "Carousel-5.dc.html",
+      "x": 4640,
+      "y": 7300,
+      "w": 1080,
+      "h": 1350,
+      "title": "Карусель 5/6 · Спикеры"
+    },
+    {
+      "file": "Carousel-6.dc.html",
+      "x": 5800,
+      "y": 7300,
+      "w": 1080,
+      "h": 1350,
+      "title": "Карусель 6/6 · Регистрация"
+    },
+    {
+      "file": "Hero-Pilot-1.dc.html",
+      "x": 0,
+      "y": 9050,
+      "w": 1440,
+      "h": 920,
+      "title": "Пилот в hero · 1 · Плашка над заголовком",
+      "expand": "fill"
+    },
+    {
+      "file": "Hero-Pilot-2.dc.html",
+      "x": 1520,
+      "y": 9050,
+      "w": 1440,
+      "h": 980,
+      "title": "Пилот в hero · 2 · Карточка под кнопками",
+      "expand": "fill"
+    },
+    {
+      "file": "Hero-Pilot-3.dc.html",
+      "x": 3040,
+      "y": 9050,
+      "w": 1440,
+      "h": 980,
+      "title": "Пилот в hero · 3 · Тёмная полоса внизу",
+      "expand": "fill"
+    },
+    {
+      "file": "About-Bonus-1.dc.html",
+      "x": 0,
+      "y": 10450,
+      "w": 1440,
+      "h": 1240,
+      "title": "Что даст вебинар · 1 · Две цветные карточки",
+      "expand": "fill"
+    },
+    {
+      "file": "About-Bonus-2.dc.html",
+      "x": 1520,
+      "y": 10450,
+      "w": 1440,
+      "h": 1120,
+      "title": "Что даст вебинар · 2 · Полоса «А ещё»",
+      "expand": "fill"
+    },
+    {
+      "file": "About-Bonus-3.dc.html",
+      "x": 3040,
+      "y": 10450,
+      "w": 1440,
+      "h": 1240,
+      "title": "Что даст вебинар · 3 · Бонус-карточки с иконками",
+      "expand": "fill"
+    }
+  ],
+  "annotations": [
+    {
+      "id": "heroTitle",
+      "x": 0,
+      "y": -300,
+      "w": 240,
+      "maxW": 4480,
+      "text": "Hero-блок · 3 варианта",
+      "kind": "title1"
+    },
+    {
+      "id": "programTitle",
+      "x": 1520,
+      "y": 1000,
+      "w": 240,
+      "maxW": 4480,
+      "text": "Блок «Программа» · 3 варианта",
+      "kind": "title1"
+    },
+    {
+      "id": "speakersTitle",
+      "x": 1520,
+      "y": 2620,
+      "w": 240,
+      "maxW": 4480,
+      "text": "Блок «Спикеры» · 3 варианта",
+      "kind": "title1"
+    },
+    {
+      "id": "registerTitle",
+      "x": 1520,
+      "y": 4360,
+      "w": 240,
+      "maxW": 4480,
+      "text": "Блок «Регистрация» · 3 варианта",
+      "kind": "title1"
+    },
+    {
+      "id": "heroNewTitle",
+      "x": 1520,
+      "y": 5720,
+      "w": 240,
+      "maxW": 7520,
+      "text": "Hero-блок · 5 новых вариантов",
+      "kind": "title1"
+    },
+    {
+      "id": "carouselTitle",
+      "x": 0,
+      "y": 7020,
+      "w": 240,
+      "maxW": 6880,
+      "text": "Карусель для соцсетей · 1080×1350",
+      "kind": "title1"
+    },
+    {
+      "id": "pilotTitle",
+      "x": 0,
+      "y": 8770,
+      "w": 240,
+      "maxW": 4480,
+      "text": "Пилот Copilot в hero · 3 варианта",
+      "kind": "title1"
+    },
+    {
+      "id": "aboutBonusTitle",
+      "x": 0,
+      "y": 10170,
+      "w": 240,
+      "maxW": 4480,
+      "text": "«Что даст вебинар» + пилот и викторина · 3 варианта",
+      "kind": "title1"
+    }
+  ],
+  "launch": {
+    "view": "canvas"
+  }
+}

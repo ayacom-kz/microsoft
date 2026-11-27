@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>Что даст вебинар · 1 · Две цветные карточки</title>
+<script src="./_runtime/react.js"></script>
+<script src="./_runtime/react-dom.js"></script>
+<script src="./_runtime/support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;display=swap">
+<style>
+body{margin:0}
+a{color:#111114}a:hover{color:#4A4A52}
+a:focus-visible,button:focus-visible{outline:2px solid #111114;outline-offset:3px}
+.nav{text-decoration:none}
+.btn{text-decoration:none;transition:filter .15s ease, background-color .15s ease}
+.btn:hover{filter:brightness(0.92)}
+.ghost:hover{background-color:#F2F2F4}
+.field{width:100%;box-sizing:border-box;min-height:56px;padding:0 18px;border:1.5px solid #D4D4DA;border-radius:14px;background:#FFFFFF;font:500 17px 'Manrope',system-ui,sans-serif;color:#111114}
+.field::placeholder{color:#8A8A93}
+.field:focus{outline:none;border-color:#111114;box-shadow:0 0 0 3px rgba(17,17,20,0.12)}
+.submit{border:0;cursor:pointer;font-family:'Manrope',system-ui,sans-serif}
+.submit:focus-visible{outline:2px solid #111114;outline-offset:3px}
+.submit:hover{filter:brightness(1.25)}
+.hero{background:#EEF0F8 url(./assets/88ce61596b751f2fbc81fc5eb304d0e5.jpg) right center / cover no-repeat}
+@media (max-width: 900px){.hero{background-size:190% auto;background-position:78% 100%;padding-bottom:78vw}}
+.bcard{background:linear-gradient(180deg,#FFFFFF 0%,#EEEFF5 46%,#EEEFF5 100%);border:1px solid #FFFFFF;box-shadow:0 0 0 1px rgba(20,20,40,0.05),0 24px 48px -28px rgba(40,40,80,0.28)}
+@media (max-width: 860px){.perf{display:none}}
+</style>
+</helmet>
+<div style="box-sizing: border-box; background: #FFFFFF; color: #111114; font-family: 'Manrope', system-ui, sans-serif; display: flex; flex-direction: column;">
+<!-- ===== ЧТО ДАСТ ВЕБИНАР ===== -->
+<section id="about" aria-labelledby="about-h" style="background-color: #ffffff">
+<div style="max-width: 1280px; margin: 0 auto; box-sizing: border-box; padding: 112px 40px; display: flex; flex-direction: column; gap: 56px;">
+<div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 16px 48px;">
+<h2 id="about-h" style="margin: 0; font-size: clamp(40px, 4.4vw, 64px); line-height: 1; font-weight: 800; letter-spacing: -0.035em; color: #000000">Что даст <span style="color: {{accent}};">вебинар</span></h2>
+<span style="font-size: 14px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: #55555E;">О вебинаре</span>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px;">
+<article class="bcard" style="border-radius: 28px; padding: 32px 32px 0; box-sizing: border-box; display: flex; flex-direction: column; gap: 18px; overflow: hidden;">
+<span style="align-self: flex-start; display: inline-flex; align-items: center; min-height: 44px; padding: 0 14px; border-radius: 12px; background: #FDE3E5; color: {{accent}}; font-size: 28px; font-weight: 800; letter-spacing: -0.02em; font-variant-numeric: tabular-nums;">01</span>
+<h3 style="margin: 0; font-size: 26px; line-height: 1.2; font-weight: 800; letter-spacing: -0.02em;">Поймёте, с каким вопросом идти к данным</h3>
+<p style="margin: 0; font-size: 16px; line-height: 1.6; color: #4A4A53;">Как из «неясного запроса» сформулировать конкретный бизнес-вопрос, какие данные из 1С взять и на что опираться при анализе.</p>
+<img src="./assets/dcfd60432a0346d22427348b76e898d8.jpg" alt="Красная папка с логотипом 1С перед стопкой стеклянных папок" style="display: block; width: calc(100% + 64px); margin: auto -32px 0; aspect-ratio: 3 / 2; object-fit: cover; background: #EEEFF5;">
+</article>
+<article class="bcard" style="border-radius: 28px; padding: 32px 32px 0; box-sizing: border-box; display: flex; flex-direction: column; gap: 18px; overflow: hidden;">
+<span style="align-self: flex-start; display: inline-flex; align-items: center; min-height: 44px; padding: 0 14px; border-radius: 12px; background: #FDE3E5; color: {{accent}}; font-size: 28px; font-weight: 800; letter-spacing: -0.02em; font-variant-numeric: tabular-nums;">02</span>
+<h3 style="margin: 0; font-size: 26px; line-height: 1.2; font-weight: 800; letter-spacing: -0.02em;">Научитесь проверять выводы AI</h3>
+<p style="margin: 0; font-size: 16px; line-height: 1.6; color: #4A4A53;">Узнаете, как получить ответ с помощью AI, оценить его корректность и превратить аналитику в понятные и полезные для бизнеса выводы.</p>
+<img src="./assets/3d9072e5c23b0cb2899930f5649421fd.jpg" alt="Стеклянная плитка с надписью AI рядом с плиткой с графиком" style="display: block; width: calc(100% + 64px); margin: auto -32px 0; aspect-ratio: 3 / 2; object-fit: cover; background: #EEEFF5;">
+</article>
+<article class="bcard" style="border-radius: 28px; padding: 32px 32px 0; box-sizing: border-box; display: flex; flex-direction: column; gap: 18px; overflow: hidden;">
+<span style="align-self: flex-start; display: inline-flex; align-items: center; min-height: 44px; padding: 0 14px; border-radius: 12px; background: #FDE3E5; color: {{accent}}; font-size: 28px; font-weight: 800; letter-spacing: -0.02em; font-variant-numeric: tabular-nums;">03</span>
+<h3 style="margin: 0; font-size: 26px; line-height: 1.2; font-weight: 800; letter-spacing: -0.02em;">Сможете обсудить свою задачу</h3>
+<p style="margin: 0; font-size: 16px; line-height: 1.6; color: #4A4A53;">Задайте вопрос экспертам Microsoft и Solvas и получите рекомендации по применению Microsoft 365 Copilot в вашей компании.</p>
+<img src="./assets/82345a559eedac6e402568ec0130a7c5.jpg" alt="Два облачка диалога: стеклянное и красное" style="display: block; width: calc(100% + 64px); margin: auto -32px 0; aspect-ratio: 3 / 2; object-fit: cover; background: #EEEFF5;">
+</article>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(420px, 100%), 1fr)); gap: 20px;">
+<a class="btn" href="#pilot" style="border-radius: 28px; background: #111114; color: #FFFFFF; padding: 32px; display: flex; align-items: flex-start; gap: 22px;">
+<span style="flex: 0 0 auto; display: inline-flex; align-items: center; justify-content: center; width: 64px; height: 64px; border-radius: 18px; background: {{accent}};"><svg aria-hidden="true" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex: 0 0 auto;"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"></path><path d="M12 15l-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z"></path><path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0"></path><path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"></path></svg></span>
+<span style="display: flex; flex-direction: column; gap: 8px;">
+<span style="font-size: 13px; font-weight: 800; letter-spacing: 0.1em; text-transform: uppercase; color: #FF4D55;">Бонус для бизнеса</span>
+<span style="font-size: 26px; line-height: 1.2; font-weight: 800; letter-spacing: -0.02em;">Пилот Microsoft Copilot</span>
+<span style="font-size: 16px; line-height: 1.55; color: #C9C9D1;">Возможность запустить пилотный проект Microsoft Copilot без первоначальных затрат на лицензии.</span>
+</span>
+</a>
+<div style="border-radius: 28px; background: {{accent}}; color: #FFFFFF; padding: 32px; display: flex; align-items: flex-start; gap: 22px;">
+<span style="flex: 0 0 auto; display: inline-flex; align-items: center; justify-content: center; width: 64px; height: 64px; border-radius: 18px; background: #FFFFFF;"><svg aria-hidden="true" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="{{accent}}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex: 0 0 auto;"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z"></path><path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8z"></path></svg></span>
+<span style="display: flex; flex-direction: column; gap: 8px;">
+<span style="font-size: 13px; font-weight: 800; letter-spacing: 0.1em; text-transform: uppercase;">Оставайтесь до конца</span>
+<span style="font-size: 26px; line-height: 1.2; font-weight: 800; letter-spacing: -0.02em;">Викторина в Kahoot!</span>
+<span style="font-size: 16px; line-height: 1.55; color: #FFE5E7;">В финале вебинара — викторина по материалам встречи. Победителей ждёт сюрприз от организаторов.</span>
+</span>
+</div>
+</div>
+</div>
+</section>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"accent":{"editor":"color","default":"#E3000F","options":["#E3000F","#E31E24","#C8102E","#B5121B"]},"$preview":{"width":1440,"height":1240}}'>
+class Component extends DCLogic {
+renderVals() {
+return { accent: this.props.accent ?? '#E3000F' };
+}
+}
+</script>
+</body>
+</html>

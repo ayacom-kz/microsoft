@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>Hero C — AI &amp; 1С</title>
+<script src="./_runtime/react.js"></script>
+<script src="./_runtime/react-dom.js"></script>
+<script src="./_runtime/support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700;800&amp;display=swap">
+<style>
+body{margin:0}
+a{color:#111114}a:hover{color:#4A4A52}
+a:focus-visible{outline:2px solid #111114;outline-offset:3px}
+.nav{text-decoration:none}
+.btn{text-decoration:none;transition:filter .15s ease, background-color .15s ease}
+.btn:hover{filter:brightness(0.92)}
+.ghost:hover{background-color:#EDEDF0}
+.onred:focus-visible{outline-color:#FFFFFF}
+.onred:hover{background-color:#F4F4F6}
+</style>
+</helmet>
+<div style="min-height: 860px; box-sizing: border-box; background: #F6F6F7; color: #111114; font-family: 'Onest', system-ui, sans-serif; display: flex; flex-direction: column;">
+<header style="max-width: 1360px; width: 100%; margin: 0 auto; box-sizing: border-box; padding: 24px 40px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px 40px;">
+<div style="display: flex; align-items: center; gap: 14px; font-size: 17px; font-weight: 700;">
+<span style="letter-spacing: 0.06em;">AYACOM</span>
+<span aria-hidden="true" style="width: 1px; height: 18px; background: #C4C4CA;"></span>
+<span>Microsoft</span>
+<span aria-hidden="true" style="width: 1px; height: 18px; background: #C4C4CA;"></span>
+<span>Solvas</span>
+</div>
+<nav aria-label="Разделы страницы" style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px 32px; font-size: 15px; font-weight: 500;">
+<a class="nav" href="#about">О вебинаре</a>
+<a class="nav" href="#program">Программа</a>
+<a class="nav" href="#speakers">Спикеры</a>
+<a class="nav" href="#register" style="font-weight: 700; color: {{accent}};">Регистрация</a>
+</nav>
+</header>
+<main style="flex: 1; max-width: 1360px; width: 100%; margin: 0 auto; box-sizing: border-box; padding: 16px 40px 40px; display: flex; flex-wrap: wrap; align-items: stretch; gap: 24px;">
+<div style="flex: 999 1 600px; min-width: 0; background: #FFFFFF; border-radius: 28px; padding: 56px 56px 52px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: space-between; gap: 40px;">
+<div style="display: flex; flex-direction: column; gap: 26px;">
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 10px;">
+<span style="display: inline-flex; align-items: center; min-height: 36px; padding: 0 16px; border-radius: 10px; background: {{accent}}; color: #FFFFFF; font-size: 18px; font-weight: 800; letter-spacing: -0.01em;">AI &amp; 1С</span>
+<span style="display: inline-flex; align-items: center; min-height: 36px; padding: 0 16px; border-radius: 10px; background: #F0F0F2; font-size: 14px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase;">Онлайн-вебинар</span>
+</div>
+<h1 style="margin: 0; max-width: 760px; font-size: clamp(44px, 5.4vw, 80px); line-height: 1.02; font-weight: 800; letter-spacing: -0.035em;">От бизнес-данных к&nbsp;бизнес-<wbr>решениям <span style="color: {{accent}};">вместе с Microsoft</span></h1>
+<p style="margin: 0; max-width: 600px; font-size: 18px; line-height: 1.6; color: #55555E;">Как понять, что стоит за цифрами в отчёте 1С? На практическом примере разберём, как поставить вопрос к данным, проверить ответ AI и использовать его для принятия решения.</p>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 12px;">
+<a class="btn" href="#register" style="display: inline-flex; align-items: center; gap: 10px; min-height: 56px; padding: 0 30px; border-radius: 14px; background: #111114; color: #FFFFFF; font-size: 17px; font-weight: 700;">Зарегистрироваться
+<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="M13 6l6 6-6 6"></path></svg>
+</a>
+<a class="btn ghost" href="#program" style="display: inline-flex; align-items: center; min-height: 56px; padding: 0 30px; border-radius: 14px; background: #F6F6F7; color: #111114; font-size: 17px; font-weight: 700;">Смотреть программу</a>
+</div>
+</div>
+<aside aria-label="Дата и формат" style="flex: 1 1 340px; min-width: 0; background: {{accent}}; color: #FFFFFF; border-radius: 28px; padding: 44px 40px 40px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: space-between; gap: 36px;">
+<div style="display: flex; flex-direction: column; gap: 6px;">
+<span style="font-size: 14px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase;">Когда</span>
+<span style="font-size: clamp(120px, 12vw, 176px); line-height: 0.82; font-weight: 800; letter-spacing: -0.06em;">10</span>
+<span style="font-size: 32px; line-height: 1.1; font-weight: 700; letter-spacing: -0.02em;">декабря 2026</span>
+</div>
+<div style="display: flex; flex-direction: column; gap: 0;">
+<div style="display: flex; justify-content: space-between; align-items: baseline; gap: 16px; padding: 16px 0; border-top: 1px solid rgba(255,255,255,0.35); font-size: 17px;">
+<span>Время</span>
+<span style="font-weight: 700;">16:00–17:15</span>
+</div>
+<div style="display: flex; justify-content: space-between; align-items: baseline; gap: 16px; padding: 16px 0; border-top: 1px solid rgba(255,255,255,0.35); font-size: 17px;">
+<span>Формат</span>
+<span style="font-weight: 700;">Онлайн</span>
+</div>
+<div style="display: flex; justify-content: space-between; align-items: baseline; gap: 16px; padding: 16px 0; border-top: 1px solid rgba(255,255,255,0.35); border-bottom: 1px solid rgba(255,255,255,0.35); font-size: 17px;">
+<span>Спикеры</span>
+<span style="font-weight: 700; text-align: right;">Microsoft · Solvas</span>
+</div>
+</div>
+<a class="btn onred" href="#register" style="display: inline-flex; align-items: center; justify-content: center; min-height: 52px; padding: 0 24px; border-radius: 14px; background: #FFFFFF; color: #111114; font-size: 16px; font-weight: 700;">Получить ссылку на подключение</a>
+</aside>
+</main>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"accent":{"editor":"color","default":"#E31E24","options":["#E31E24","#C8102E","#D7262B","#B5121B"]},"$preview":{"width":1440,"height":860}}'>
+class Component extends DCLogic {
+renderVals() {
+return { accent: this.props.accent ?? '#E31E24' };
+}
+}
+</script>
+</body>
+</html>

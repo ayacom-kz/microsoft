@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>Программа — вариант 1</title>
+<script src="./_runtime/react.js"></script>
+<script src="./_runtime/react-dom.js"></script>
+<script src="./_runtime/support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;display=swap">
+<style>
+body{margin:0}
+a{color:#111114}a:hover{color:#4A4A52}
+a:focus-visible{outline:2px solid #111114;outline-offset:3px}
+.btn{text-decoration:none;transition:filter .15s ease}
+.btn:hover{filter:brightness(0.92)}
+</style>
+</helmet>
+<section aria-labelledby="p1-h" style="background: #FFFFFF; color: #111114; font-family: 'Manrope', system-ui, sans-serif;">
+<div style="max-width: 1280px; margin: 0 auto; box-sizing: border-box; padding: 112px 40px; display: flex; flex-wrap: wrap; align-items: flex-start; gap: 56px 88px;">
+
+<div style="flex: 1 1 340px; min-width: 0; display: flex; flex-direction: column; gap: 22px;">
+<span style="font-size: 14px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: #55555E;">10 декабря · Онлайн</span>
+<h2 id="p1-h" style="margin: 0; font-size: clamp(40px, 4.4vw, 64px); line-height: 1; font-weight: 800; letter-spacing: -0.035em;">Программа <span style="color: {{accent}};">вебинара</span></h2>
+<p style="margin: 0; max-width: 380px; font-size: 17px; line-height: 1.6; color: #55555E;">От вопроса к отчёту до проверенного вывода — за одну встречу.</p>
+<div style="display: flex; align-items: flex-end; gap: 14px; padding: 28px 0 24px; border-top: 1px solid #E4E4E9; border-bottom: 1px solid #E4E4E9;">
+<span style="font-size: 112px; line-height: 0.8; font-weight: 800; letter-spacing: -0.06em; color: {{accent}};">75</span>
+<span style="font-size: 20px; line-height: 1.2; font-weight: 700; padding-bottom: 2px;">минут<br><span style="font-weight: 500; color: #55555E;">16:00–17:15</span></span>
+</div>
+<ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 10px; font-size: 15px; font-weight: 600;">
+<li style="display: flex; align-items: center; gap: 12px;"><span aria-hidden="true" style="width: 40px; height: 8px; border-radius: 999px; background: #D9DAE2;"></span>Введение и постановка вопроса — 30 мин</li>
+<li style="display: flex; align-items: center; gap: 12px;"><span aria-hidden="true" style="width: 40px; height: 8px; border-radius: 999px; background: {{accent}};"></span>Практика на отчёте 1С — 30 мин</li>
+<li style="display: flex; align-items: center; gap: 12px;"><span aria-hidden="true" style="width: 40px; height: 8px; border-radius: 999px; background: #111114;"></span>Ваши вопросы — 15 мин</li>
+</ul>
+<a class="btn" href="#register" style="align-self: flex-start; margin-top: 10px; display: inline-flex; align-items: center; gap: 10px; min-height: 56px; padding: 0 30px; border-radius: 999px; background: {{accent}}; color: #FFFFFF; font-size: 17px; font-weight: 700;">Зарегистрироваться
+<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="M13 6l6 6-6 6"></path></svg>
+</a>
+</div>
+
+<div style="flex: 999 1 600px; min-width: 0; position: relative;">
+<div aria-hidden="true" style="position: absolute; left: 131px; top: 18px; bottom: 18px; width: 2px; background: #E4E4E9;"></div>
+<ol style="position: relative; margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 12px;">
+
+<li style="position: relative; display: grid; grid-template-columns: 104px 56px minmax(0, 1fr); align-items: start;">
+<div style="display: flex; flex-direction: column; gap: 4px; padding-top: 22px;">
+<span style="font-size: 22px; font-weight: 800; font-variant-numeric: tabular-nums;">16:00</span>
+<span style="font-size: 13px; font-weight: 700; color: #5E5E68;">10 мин</span>
+</div>
+<div style="display: flex; justify-content: center; padding-top: 28px;"><span aria-hidden="true" style="width: 16px; height: 16px; border-radius: 50%; background: #FFFFFF; border: 3px solid #C9CAD3; box-sizing: border-box;"></span></div>
+<div style="padding: 20px 28px 24px; border-radius: 22px; background: #F4F4F7; display: flex; flex-direction: column; gap: 8px;">
+<h3 style="margin: 0; font-size: 24px; line-height: 1.2; font-weight: 800; letter-spacing: -0.015em;">Введение</h3>
+<p style="margin: 0; font-size: 16px; line-height: 1.6; color: #4A4A53;">Представим спикеров и задачу, которую разберём на вебинаре.</p>
+</div>
+</li>
+
+<li style="position: relative; display: grid; grid-template-columns: 104px 56px minmax(0, 1fr); align-items: start;">
+<div style="display: flex; flex-direction: column; gap: 4px; padding-top: 22px;">
+<span style="font-size: 22px; font-weight: 800; font-variant-numeric: tabular-nums;">16:10</span>
+<span style="font-size: 13px; font-weight: 700; color: #5E5E68;">20 мин</span>
+</div>
+<div style="display: flex; justify-content: center; padding-top: 28px;"><span aria-hidden="true" style="width: 16px; height: 16px; border-radius: 50%; background: #FFFFFF; border: 3px solid #C9CAD3; box-sizing: border-box;"></span></div>
+<div style="padding: 20px 28px 24px; border-radius: 22px; background: #F4F4F7; display: flex; flex-direction: column; gap: 8px;">
+<h3 style="margin: 0; font-size: 24px; line-height: 1.2; font-weight: 800; letter-spacing: -0.015em;">AI и бизнес-данные</h3>
+<p style="margin: 0; font-size: 16px; line-height: 1.6; color: #4A4A53;">Сформулируем вопрос к отчёту 1С. Определим, какие показатели понадобятся для ответа и какую часть анализа можно поручить AI.</p>
+</div>
+</li>
+
+<li style="position: relative; display: grid; grid-template-columns: 104px 56px minmax(0, 1fr); align-items: start;">
+<div style="display: flex; flex-direction: column; gap: 4px; padding-top: 30px;">
+<span style="font-size: 22px; font-weight: 800; font-variant-numeric: tabular-nums; color: {{accent}};">16:30</span>
+<span style="font-size: 13px; font-weight: 700; color: #5E5E68;">30 мин</span>
+</div>
+<div style="display: flex; justify-content: center; padding-top: 34px;"><span aria-hidden="true" style="width: 24px; height: 24px; border-radius: 50%; background: {{accent}}; box-shadow: 0 0 0 6px #FDE3E5;"></span></div>
+<div style="padding: 28px 32px 32px; border-radius: 24px; background: {{accent}}; color: #FFFFFF; display: flex; flex-direction: column; gap: 10px; box-shadow: 0 28px 56px -30px rgba(227,0,15,0.55);">
+<span style="align-self: flex-start; display: inline-flex; align-items: center; min-height: 28px; padding: 0 12px; border-radius: 999px; background: #FFFFFF; color: #111114; font-size: 12px; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase;">Главная часть</span>
+<h3 style="margin: 0; font-size: 30px; line-height: 1.15; font-weight: 800; letter-spacing: -0.02em;">Практический разбор</h3>
+<p style="margin: 0; font-size: 17px; line-height: 1.6;">Пройдём путь от исходного отчёта до вывода. Составим запрос, разберём ответ AI и сверим его с цифрами. Обсудим, что стоит уточнить перед принятием решения.</p>
+</div>
+</li>
+
+<li style="position: relative; display: grid; grid-template-columns: 104px 56px minmax(0, 1fr); align-items: start;">
+<div style="display: flex; flex-direction: column; gap: 4px; padding-top: 22px;">
+<span style="font-size: 22px; font-weight: 800; font-variant-numeric: tabular-nums;">17:00</span>
+<span style="font-size: 13px; font-weight: 700; color: #5E5E68;">15 мин</span>
+</div>
+<div style="display: flex; justify-content: center; padding-top: 28px;"><span aria-hidden="true" style="width: 16px; height: 16px; border-radius: 50%; background: #FFFFFF; border: 3px solid #C9CAD3; box-sizing: border-box;"></span></div>
+<div style="padding: 20px 28px 24px; border-radius: 22px; background: #F4F4F7; display: flex; flex-direction: column; gap: 8px;">
+<h3 style="margin: 0; font-size: 24px; line-height: 1.2; font-weight: 800; letter-spacing: -0.015em;">Вопросы участников</h3>
+<p style="margin: 0; font-size: 16px; line-height: 1.6; color: #4A4A53;">Обсудим ваши задачи и сценарии применения Microsoft 365 Copilot в повседневной работе.</p>
+</div>
+</li>
+
+<li style="position: relative; display: grid; grid-template-columns: 104px 56px minmax(0, 1fr); align-items: center;">
+<span style="font-size: 22px; font-weight: 800; font-variant-numeric: tabular-nums; color: #5E5E68;">17:15</span>
+<div style="display: flex; justify-content: center;"><span aria-hidden="true" style="width: 16px; height: 16px; border-radius: 50%; background: #111114;"></span></div>
+<span style="font-size: 16px; font-weight: 600; color: #5E5E68;">Завершение</span>
+</li>
+</ol>
+</div>
+
+</div>
+</section>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"accent":{"editor":"color","default":"#E3000F","options":["#E3000F","#E31E24","#C8102E","#B5121B"]},"$preview":{"width":1440,"height":1180}}'>
+class Component extends DCLogic {
+renderVals() {
+return { accent: this.props.accent ?? '#E3000F' };
+}
+}
+</script>
+</body>
+</html>
