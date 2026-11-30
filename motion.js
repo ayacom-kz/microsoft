@@ -53,7 +53,7 @@
   }, {threshold: 0.01});
   function attach() {
     if (!document.querySelector('#dc-root #register h2')) return false;
-    document.querySelectorAll('section[id] h2, .bcard, #program ol > li, .ticket, .bonus-card, .gift-card').forEach(el => {
+    document.querySelectorAll('section[id] h2, .bcard, #program ol > li, .ticket, .bonus-card, .gift-card, .speaker-facts > div').forEach(el => {
       if (el.getBoundingClientRect().top >= innerHeight) el.classList.add('awaiting-view');
       reveal.observe(el);
     });
