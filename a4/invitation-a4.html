@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>Приглашение A4 — AI & 1С (2 листа)</title>
+<style>
+@font-face { font-family: 'Manrope'; font-weight: 200 800; src: url('../social/Manrope.ttf') format('truetype'); }
+@page { size: A4; margin: 0; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+body { font-family: 'Manrope', system-ui, sans-serif; color: #111114; background: #fff; }
+.page { position: relative; width: 210mm; height: 297mm; overflow: hidden; page-break-after: always; break-after: page; background: #EEF0F8; }
+.page:last-child { page-break-after: auto; break-after: auto; }
+:root { --red: #E3000F; --ink: #111114; --muted: #55555E; }
+
+/* ---------- Лист 1 ---------- */
+.p1 .art { position: absolute; left: 0; right: 0; bottom: 0; height: 560px; background: url('../assets/88ce61596b751f2fbc81fc5eb304d0e5.jpg') 84% 100% / auto 100% no-repeat; }
+.p1 .fade { position: absolute; inset: 0; background: linear-gradient(180deg, #EEF0F8 0%, #EEF0F8 52%, rgba(238,240,248,0) 64%); }
+.p1 .logos { position: absolute; left: 56px; right: 56px; top: 52px; display: flex; align-items: center; gap: 22px; }
+.p1 .logos img { display: block; width: auto; }
+.p1 .logos .sep { width: 2px; height: 36px; background: #C9CAD6; }
+.p1 .logos .pill { margin-left: auto; display: inline-flex; align-items: center; gap: 9px; height: 42px; padding: 0 20px; border-radius: 999px; background: var(--ink); color: #fff; font-size: 16px; font-weight: 800; }
+.pill i { width: 10px; height: 10px; border-radius: 50%; background: #FF3B47; box-shadow: 0 0 0 4px rgba(255,59,71,.28); }
+.p1 .head { position: absolute; left: 56px; right: 56px; top: 150px; }
+.eyebrow { font-size: 18px; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; color: var(--red); }
+.p1 h1 { margin-top: 10px; font-size: 220px; line-height: .86; font-weight: 800; letter-spacing: -.055em; }
+.p1 h1 span { color: var(--red); }
+.p1 .sub { margin-top: 24px; max-width: 640px; font-size: 40px; line-height: 1.12; font-weight: 800; letter-spacing: -.025em; }
+.p1 .lead { margin-top: 18px; max-width: 560px; font-size: 18px; line-height: 1.5; color: #3A3A42; }
+.p1 .facts { position: absolute; left: 56px; top: 560px; display: flex; gap: 12px; }
+.fact { display: inline-flex; align-items: center; gap: 12px; height: 62px; padding: 0 20px 0 12px; border-radius: 18px; background: rgba(255,255,255,.94); box-shadow: 0 0 0 1.5px rgba(20,20,40,.07), 0 16px 30px -20px rgba(40,40,80,.45); font-size: 24px; font-weight: 800; white-space: nowrap; }
+.fact b { display: inline-flex; width: 38px; height: 38px; align-items: center; justify-content: center; border-radius: 11px; background: #FDE3E5; color: var(--red); }
+.fact small { font-size: 14px; font-weight: 600; color: #5E5E68; margin-left: 2px; }
+.p1 .bonus { position: absolute; left: 36px; right: 36px; bottom: 36px; display: flex; align-items: center; gap: 22px; padding: 18px 24px 18px 18px; border-radius: 28px; background: var(--ink); color: #fff; box-shadow: 0 26px 50px -26px rgba(0,0,0,.65); }
+.p1 .bonus .tile { flex: 0 0 auto; width: 104px; height: 104px; border-radius: 24px; background: #EBECF5 center / cover no-repeat; }
+.p1 .bonus .t { flex: 1; min-width: 0; }
+.p1 .bonus .k { font-size: 15px; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; color: #FF4D55; }
+.p1 .bonus .v { margin-top: 6px; font-size: 29px; line-height: 1.1; font-weight: 800; letter-spacing: -.02em; }
+.p1 .bonus .v sup { color: #FF4D55; }
+.p1 .bonus .g { margin-top: 8px; font-size: 18px; font-weight: 600; color: #FFB8BD; }
+.p1 .more { position: absolute; right: 56px; bottom: 12px; font-size: 12px; font-weight: 600; color: #6A6A74; }
+
+/* ---------- Лист 2 ---------- */
+.p2 { background: #fff; padding: 36px 48px 0; }
+.p2 .top { display: flex; align-items: center; gap: 18px; padding-bottom: 14px; border-bottom: 1.5px solid #E6E6EA; }
+.p2 .top img { display: block; width: auto; }
+.p2 .top .sep { width: 2px; height: 28px; background: #D4D4DC; }
+.p2 .top .when { margin-left: auto; text-align: right; font-size: 15px; font-weight: 800; line-height: 1.3; }
+.p2 .top .when small { display: block; font-size: 12px; font-weight: 600; color: var(--muted); }
+.p2 h2.big { margin-top: 16px; font-size: 38px; line-height: 1; font-weight: 800; letter-spacing: -.035em; }
+.p2 h2.big span { color: var(--red); }
+.cards { display: grid; grid-template-columns: 1.3fr 1fr; gap: 12px; margin-top: 14px; }
+.card { position: relative; overflow: hidden; border-radius: 24px; padding: 18px 20px 16px; }
+.card.dark { background: var(--ink); color: #fff; }
+.card.red { background: var(--red); color: #fff; }
+.card .row { display: flex; gap: 16px; align-items: flex-start; }
+.card .tile { flex: 0 0 auto; width: 84px; height: 84px; border-radius: 22px; background: #EBECF5 center / cover no-repeat; box-shadow: 0 18px 32px -18px rgba(0,0,0,.6); }
+.card .k { font-size: 12px; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; }
+.card.dark .k { color: #FF4D55; } .card.red .k { color: #FFD3D6; }
+.card h3 { margin-top: 4px; font-size: 22px; line-height: 1.08; font-weight: 800; letter-spacing: -.025em; }
+.card h3 em { font-style: normal; color: #FF4D55; }
+.card p { margin-top: 6px; font-size: 12.5px; line-height: 1.4; color: #C9C9D2; }
+.card.red p { color: #FFE3E5; }
+.ms { display: flex; align-items: center; gap: 8px; margin-bottom: 10px; font-size: 13px; font-weight: 700; color: #D4D4DC; }
+.ms .sq { display: grid; grid-template-columns: 8px 8px; gap: 2px; } .ms .sq i { width: 8px; height: 8px; display: block; }
+
+.cols { display: grid; grid-template-columns: 0.9fr 1.2fr; gap: 12px; margin-top: 12px; }
+.box { border-radius: 24px; background: #F4F4F7; padding: 16px 18px; }
+.box h4 { font-size: 12px; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); }
+.spk { display: flex; flex-direction: column; gap: 9px; }
+.spk .photo { height: 190px; border-radius: 18px; background: #E9EAF0 url('../assets/speaker-levchenko.jpg') 42% 22% / cover no-repeat; }
+.spk .tag { align-self: flex-start; display: inline-flex; align-items: center; min-height: 24px; padding: 0 10px; border-radius: 999px; background: #FDE3E5; color: var(--red); font-size: 11px; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; }
+.spk .name { font-size: 27px; line-height: 1; font-weight: 800; letter-spacing: -.035em; }
+.spk .name span { color: var(--red); }
+.spk .role { font-size: 15px; font-weight: 700; color: #3A3A42; }
+.spk img { height: 24px; width: auto; align-self: flex-start; }
+.prog { margin-top: 10px; display: flex; flex-direction: column; gap: 0; position: relative; }
+.prog li { list-style: none; display: grid; grid-template-columns: 54px 1fr; gap: 12px; padding: 8px 0; border-top: 1px solid #DCDDE4; }
+.prog li:first-child { border-top: 0; padding-top: 0; }
+.prog .t { font-size: 18px; font-weight: 800; font-variant-numeric: tabular-nums; }
+.prog .t small { display: block; font-size: 11px; font-weight: 600; color: var(--muted); }
+.prog .n { font-size: 15px; font-weight: 800; line-height: 1.2; }
+.prog .d { margin-top: 2px; font-size: 12px; line-height: 1.35; color: #4A4A53; }
+.prog li.main .n { color: var(--red); }
+.prog .gift { margin-top: 6px; display: inline-block; padding: 5px 10px; border-radius: 10px; background: var(--red); color: #fff; font-size: 12px; font-weight: 800; }
+
+.reg { margin-top: 12px; display: flex; align-items: center; gap: 20px; padding: 14px 20px; border-radius: 24px; background: var(--ink); color: #fff; }
+.reg .qr { flex: 0 0 auto; width: 92px; height: 92px; border-radius: 16px; border: 2px dashed rgba(255,255,255,.45); display: flex; align-items: center; justify-content: center; text-align: center; font-size: 12px; font-weight: 700; color: rgba(255,255,255,.75); padding: 8px; }
+.reg .k { font-size: 12px; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; color: #FF4D55; }
+.reg .v { margin-top: 4px; font-size: 22px; line-height: 1.1; font-weight: 800; letter-spacing: -.02em; }
+.reg .u { margin-top: 5px; font-size: 15px; font-weight: 700; color: #FFB8BD; }
+.reg .s { margin-top: 2px; font-size: 12px; color: #B9B9C3; }
+.foot { position: absolute; left: 48px; right: 48px; bottom: 22px; }
+.foot .fine { padding-top: 10px; border-top: 1px solid #E6E6EA; font-size: 9.5px; line-height: 1.45; color: #6A6A74; }
+.foot .contact { margin-top: 6px; display: flex; flex-wrap: wrap; gap: 4px 22px; font-size: 12px; font-weight: 700; color: var(--ink); }
+</style>
+</head>
+<body>
+
+<!-- ============ ЛИСТ 1: ОБЛОЖКА ============ -->
+<section class="page p1">
+  <div class="art"></div>
+  <div class="fade"></div>
+  <div class="logos">
+    <img src="../assets/bdf1690702ae4757779d342e99e6babb.png" alt="AYACOM" style="height: 56px">
+    <span class="sep"></span>
+    <img src="../assets/8f69b9f50f5d8af22c3fc43c896d79aa.png" alt="Microsoft" style="height: 30px">
+    <span class="pill"><i></i>Онлайн-вебинар</span>
+  </div>
+  <div class="head">
+    <div class="eyebrow">Приглашаем на вебинар</div>
+    <h1>AI <span>&amp;</span> 1С</h1>
+    <p class="sub">От бизнес-данных к бизнес-решениям вместе с&nbsp;Microsoft</p>
+  </div>
+  <div class="facts">
+    <div class="fact"><b><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></b>10 декабря 2026</div>
+    <div class="fact"><b><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></b>16:00–17:15<small>по времени Казахстана</small></div>
+  </div>
+  <div class="bonus">
+    <div class="tile" style="background-image:url('../assets/copilot-3d.jpg')"></div>
+    <div class="t">
+      <div class="k">Бонус каждому участнику</div>
+      <div class="v">Пробная лицензия Microsoft&nbsp;365&nbsp;Copilot<sup>*</sup></div>
+      <div class="g">+ подарки самым внимательным участникам викторины</div>
+    </div>
+    <div class="tile" style="background-image:url('../assets/gift-3d.jpg'); width: 88px; height: 88px; border-radius: 20px;"></div>
+  </div>
+  <div class="more">* Условия — на обороте</div>
+</section>
+
+<!-- ============ ЛИСТ 2: ДЕТАЛИ ============ -->
+<section class="page p2">
+  <div class="top">
+    <img src="../assets/bdf1690702ae4757779d342e99e6babb.png" alt="AYACOM" style="height: 42px">
+    <span class="sep"></span>
+    <img src="../assets/8f69b9f50f5d8af22c3fc43c896d79aa.png" alt="Microsoft" style="height: 24px">
+    <div class="when">AI &amp; 1С · 10 декабря 2026<small>16:00–17:15 по времени Казахстана · онлайн</small></div>
+  </div>
+
+  <h2 class="big">Узнайте. Получите. <span>Выиграйте.</span></h2>
+
+  <div class="cards">
+    <div class="card dark">
+      <div class="ms"><span class="sq"><i style="background:#F25022"></i><i style="background:#7FBA00"></i><i style="background:#00A4EF"></i><i style="background:#FFB900"></i></span>Microsoft 365 Copilot</div>
+      <div class="row">
+        <div>
+          <h3>Гарантированный бонус — <em>каждому участнику</em></h3>
+          <p>Предоставим вам пробную версию лицензии Microsoft&nbsp;365&nbsp;Copilot<sup style="color:#FF4D55">*</sup>. Оцените возможности AI в привычных приложениях Microsoft&nbsp;365.</p>
+        </div>
+        <div class="tile" style="background-image:url('../assets/copilot-3d.jpg')"></div>
+      </div>
+    </div>
+    <div class="card red">
+      <div class="row" style="flex-direction: column;">
+        <div class="tile" style="width: 72px; height: 72px; border-radius: 18px; background-image:url('../assets/gift-3d.jpg');"></div>
+        <div>
+          <div class="k">Викторина Kahoot!</div>
+          <h3>Самым внимательным&nbsp;— подарки!</h3>
+          <p>Слушайте внимательно и поборитесь за подарки в финальной викторине. Нужен смартфон.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="cols">
+    <div class="box spk">
+      <h4>Спикер</h4>
+      <div class="photo" role="img" aria-label="Андрей Левченко"></div>
+      <img src="../assets/89a9d408e5044d13573553281db58454.svg" alt="Solvas — Powered by ALSO">
+      <span class="tag">Эксперт Solvas</span>
+      <div class="name">Андрей <span>Левченко</span></div>
+      <div class="role">Системный архитектор</div>
+    </div>
+    <div class="box">
+      <h4>Программа · 75 минут</h4>
+      <ul class="prog">
+        <li><div class="t">16:00<small>10 мин</small></div><div><div class="n">Введение</div><div class="d">Представим спикера и задачу, которую разберём на вебинаре.</div></div></li>
+        <li><div class="t">16:10<small>20 мин</small></div><div><div class="n">AI и бизнес-данные</div><div class="d">Сформулируем вопрос к отчёту 1С. Определим, какие показатели понадобятся и какую часть анализа можно поручить AI.</div></div></li>
+        <li class="main"><div class="t">16:30<small>30 мин</small></div><div><div class="n">Практический разбор</div><div class="d">От исходного отчёта до вывода: составим запрос, разберём ответ AI и сверим его с цифрами.</div></div></li>
+        <li><div class="t">17:00<small>15 мин</small></div><div><div class="n">Вопросы и викторина Kahoot!</div><div class="d">Обсудим ваши задачи и сценарии применения Microsoft 365 Copilot.</div><span class="gift">Оставайтесь до конца — подарки самым внимательным!</span></div></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="reg">
+    <div class="qr">QR-код регистрации</div>
+    <div>
+      <div class="k">Участие бесплатное</div>
+      <div class="v">Зарегистрируйтесь на вебинар</div>
+      <div class="u">ayacom-kz.github.io/microsoft</div>
+      <div class="s">Регистрация с корпоративной электронной почты</div>
+    </div>
+  </div>
+
+  <div class="foot">
+    <div class="fine">* Для получения пробной лицензии необходимо зарегистрироваться с корпоративной электронной почты, принять участие в вебинаре и соответствовать условиям предоставления пробных лицензий. Участниками акции могут быть юридические лица; до 25 пробных лицензий на компанию сроком на 1 месяц. Активация осуществляется самостоятельно. Услуги внедрения, настройки и сопровождения предоставляются отдельно. Полные условия — в Положении о рекламной акции на сайте.</div>
+    <div class="contact"><span>ТОО «AYACOM» · г. Атырау, ул. Академик Бинеш Жарбосынов, 5 (БЦ City Park)</span><span>+7 (7122) 30-66-99</span><span>info@ayacom.kz</span><span>ayacom.kz</span></div>
+  </div>
+</section>
+
+</body>
+</html>
