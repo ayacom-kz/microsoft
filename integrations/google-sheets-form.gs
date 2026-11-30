@@ -16,7 +16,8 @@
  */
 
 const SHEET_NAME = 'Регистрации';
-const HEADERS = ['Дата и время', 'Имя', 'Email', 'Компания', 'Повтор email', 'Страница'];
+const HEADERS = ['Дата и время', 'Имя', 'Email', 'Компания', 'Повтор email', 'Страница',
+                 'Согласие на обработку ПДн', 'Согласие на рассылку'];
 
 // Необязательно: адрес, на который приходит письмо о каждой новой заявке. Пусто — без уведомлений.
 const NOTIFY_EMAIL = '';
@@ -30,6 +31,10 @@ function doPost(e) {
   const name = clean_(p.name, 120);
   const email = clean_(p.email, 160).toLowerCase();
   const company = clean_(p.company, 160);
+  const consent = clean_(p.consent, 10);
+  const marketing = clean_(p.marketing, 10);
+  // Без согласия на обработку персональных данных заявку не сохраняем.
+  if (!consent) return json_({ ok: false, error: 'consent' });
   if (!name || !company || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
     return json_({ ok: false, error: 'invalid' });
   }
@@ -41,7 +46,8 @@ function doPost(e) {
     const last = sheet.getLastRow();
     const emails = last > 1 ? sheet.getRange(2, 3, last - 1, 1).getValues().flat() : [];
     const duplicate = emails.indexOf(email) !== -1;
-    sheet.appendRow([new Date(), name, email, company, duplicate ? 'да' : '', clean_(p.page, 300)]);
+    sheet.appendRow([new Date(), name, email, company, duplicate ? 'да' : '', clean_(p.page, 300),
+                     consent ? 'да' : 'нет', marketing ? 'да' : 'нет']);
   } finally {
     lock.releaseLock();
   }
@@ -63,11 +69,12 @@ function sheet_() {
   let sheet = ss.getSheetByName(SHEET_NAME);
   if (!sheet) {
     sheet = ss.insertSheet(SHEET_NAME);
-    sheet.appendRow(HEADERS);
-    sheet.getRange(1, 1, 1, HEADERS.length).setFontWeight('bold');
     sheet.setFrozenRows(1);
     sheet.getRange('A:A').setNumberFormat('dd.mm.yyyy hh:mm');
   }
+  // Заголовки ставим/обновляем всегда: так в старой таблице появятся новые колонки.
+  const head = sheet.getRange(1, 1, 1, HEADERS.length);
+  if (head.getValues()[0].join('|') !== HEADERS.join('|')) head.setValues([HEADERS]).setFontWeight('bold');
   return sheet;
 }
 
