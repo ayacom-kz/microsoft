@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>AI & 1С — титульный слайд (4:5)</title>
+<style>
+@font-face { font-family: 'Manrope'; font-weight: 200 800; src: url('./Manrope.ttf') format('truetype'); }
+* { box-sizing: border-box; margin: 0; }
+html, body { width: 1080px; height: 1350px; background: #EEF0F8; }
+body { font-family: 'Manrope', system-ui, sans-serif; color: #111114; }
+.slide { position: relative; width: 1080px; height: 1350px; overflow: hidden;
+  background: #EEF0F8 url('../assets/88ce61596b751f2fbc81fc5eb304d0e5.jpg') 80% 100% / auto 780px no-repeat; }
+.fade { position: absolute; inset: 0; background: linear-gradient(180deg, #EEF0F8 0%, #EEF0F8 46%, rgba(238,240,248,0) 58%); }
+.logos { position: absolute; left: 72px; right: 72px; top: 64px; display: flex; align-items: center; gap: 28px; }
+.logos img { display: block; width: auto; }
+.logos .sep { width: 2px; height: 44px; background: #C9CAD6; }
+.pill { position: absolute; right: 72px; top: 66px; display: inline-flex; align-items: center; gap: 10px; height: 52px; padding: 0 24px; border-radius: 999px; background: #111114; color: #fff; font-size: 22px; font-weight: 800; }
+.pill i { width: 12px; height: 12px; border-radius: 50%; background: #FF3B47; box-shadow: 0 0 0 5px rgba(255,59,71,.28); }
+.head { position: absolute; left: 72px; top: 190px; right: 72px; }
+.eyebrow { font-size: 26px; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; color: #E3000F; }
+h1 { margin-top: 14px; font-size: 270px; line-height: .86; font-weight: 800; letter-spacing: -.055em; }
+h1 span { color: #E3000F; }
+.sub { margin-top: 28px; max-width: 800px; font-size: 52px; line-height: 1.12; font-weight: 800; letter-spacing: -.025em; }
+.facts { position: absolute; left: 72px; top: 650px; display: flex; flex-direction: row; gap: 14px; }
+.fact { display: inline-flex; align-items: center; gap: 16px; height: 72px; padding: 0 24px 0 16px; border-radius: 22px; background: rgba(255,255,255,.92); box-shadow: 0 0 0 1.5px rgba(20,20,40,.07), 0 18px 36px -22px rgba(40,40,80,.4); font-size: 32px; font-weight: 800; white-space: nowrap; }
+.fact b { display: inline-flex; width: 44px; height: 44px; align-items: center; justify-content: center; border-radius: 13px; background: #FDE3E5; color: #E3000F; }
+.fact small { font-size: 20px; font-weight: 600; color: #5E5E68; margin-left: 4px; }
+.bonus { position: absolute; left: 48px; right: 48px; bottom: 48px; display: flex; align-items: center; gap: 26px; padding: 22px 30px 22px 22px; border-radius: 36px; background: #111114; color: #fff; box-shadow: 0 30px 60px -28px rgba(0,0,0,.6); }
+.bonus .tile { flex: 0 0 auto; width: 132px; height: 132px; border-radius: 30px; background: #EBECF5 center / cover no-repeat; }
+.bonus .t { flex: 1; min-width: 0; }
+.bonus .k { font-size: 22px; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; color: #FF4D55; }
+.bonus .v { margin-top: 8px; font-size: 40px; line-height: 1.08; font-weight: 800; letter-spacing: -.02em; }
+.bonus .v sup { color: #FF4D55; }
+.bonus .g { margin-top: 10px; font-size: 26px; font-weight: 600; color: #FFB8BD; }
+.note { position: absolute; left: 72px; bottom: 14px; font-size: 16px; font-weight: 600; color: #6A6A74; }
+</style>
+</head>
+<body>
+<div class="slide">
+  <div class="fade"></div>
+  <div class="logos">
+    <img src="../assets/bdf1690702ae4757779d342e99e6babb.png" alt="AYACOM" style="height: 64px">
+    <span class="sep"></span>
+    <img src="../assets/8f69b9f50f5d8af22c3fc43c896d79aa.png" alt="Microsoft" style="height: 34px">
+  </div>
+  <div class="pill"><i></i>Онлайн-вебинар</div>
+
+  <div class="head">
+    <div class="eyebrow">Вебинар для бизнеса</div>
+    <h1>AI <span>&amp;</span> 1С</h1>
+    <p class="sub">От бизнес-данных к бизнес-решениям вместе с&nbsp;Microsoft</p>
+  </div>
+
+  <div class="facts">
+    <div class="fact"><b><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></b>10 декабря 2026</div>
+    <div class="fact"><b><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></b>16:00<small>по времени Казахстана</small></div>
+  </div>
+
+  <div class="bonus">
+    <div class="tile" style="background-image:url('../assets/copilot-3d.jpg')"></div>
+    <div class="t">
+      <div class="k">Бонус каждому участнику</div>
+      <div class="v">Пробная лицензия Microsoft&nbsp;365&nbsp;Copilot<sup>*</sup></div>
+      <div class="g">+ подарки самым внимательным</div>
+    </div>
+    <div class="tile" style="background-image:url('../assets/gift-3d.jpg'); width: 112px; height: 112px; border-radius: 26px;"></div>
+  </div>
+  <div class="note">* Условия — в Положении об акции на сайте</div>
+</div>
+</body>
+</html>
