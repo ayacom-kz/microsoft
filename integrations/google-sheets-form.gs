@@ -17,7 +17,7 @@
 
 const SHEET_NAME = 'Регистрации';
 const HEADERS = ['Дата и время', 'Имя', 'Email', 'Компания', 'Повтор email', 'Страница',
-                 'Согласие на обработку ПДн', 'Согласие на рассылку'];
+                 'Согласие на обработку ПДн'];
 
 // Необязательно: адрес, на который приходит письмо о каждой новой заявке. Пусто — без уведомлений.
 const NOTIFY_EMAIL = '';
@@ -32,7 +32,6 @@ function doPost(e) {
   const email = clean_(p.email, 160).toLowerCase();
   const company = clean_(p.company, 160);
   const consent = clean_(p.consent, 10);
-  const marketing = clean_(p.marketing, 10);
   // Без согласия на обработку персональных данных заявку не сохраняем.
   if (!consent) return json_({ ok: false, error: 'consent' });
   if (!name || !company || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
@@ -47,7 +46,7 @@ function doPost(e) {
     const emails = last > 1 ? sheet.getRange(2, 3, last - 1, 1).getValues().flat() : [];
     const duplicate = emails.indexOf(email) !== -1;
     sheet.appendRow([new Date(), name, email, company, duplicate ? 'да' : '', clean_(p.page, 300),
-                     consent ? 'да' : 'нет', marketing ? 'да' : 'нет']);
+                     consent ? 'да' : 'нет']);
   } finally {
     lock.releaseLock();
   }
